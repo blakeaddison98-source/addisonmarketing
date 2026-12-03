@@ -60,6 +60,7 @@
             --color-gray: #9299AA;
             --color-success: #10B981;
             --color-error: #EF4444;
+            --color-warning: #F59E0B;
             
             --font-primary: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
             --font-display: 'Space Grotesk', 'Inter', sans-serif;
@@ -187,10 +188,10 @@
         }
 
         .glass-dark {
-            background: rgba(8, 13, 26, 0.6);
+            background: rgba(255, 255, 255, 0.03);
             backdrop-filter: blur(12px);
             -webkit-backdrop-filter: blur(12px);
-            border: 1px solid rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.08);
         }
 
         .grid {
@@ -201,6 +202,7 @@
         .grid-2 { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
         .grid-3 { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
         .grid-4 { grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
+        .grid-5 { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
 
         .flex {
             display: flex;
@@ -258,7 +260,7 @@
 
         .section-dark .btn-secondary {
             color: var(--color-white);
-            border-color: var(--color-white);
+            border-color: rgba(255, 255, 255, 0.3);
         }
 
         .btn-secondary:hover {
@@ -269,6 +271,11 @@
         .section-dark .btn-secondary:hover {
             background: var(--color-white);
             color: var(--color-navy);
+        }
+
+        .btn-sm {
+            padding: 0.5rem 1rem;
+            font-size: 0.875rem;
         }
 
         /* =========================================
@@ -663,7 +670,163 @@
         }
 
         /* =========================================
-           9. SERVICES PAGE STYLES
+           9. CERTIFICATIONS SECTION STYLES
+           ========================================= */
+        .certifications-section {
+            background: linear-gradient(180deg, var(--color-navy) 0%, #0c1224 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .certifications-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80%;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--color-blue), var(--color-violet), transparent);
+        }
+
+        .cert-header {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto var(--spacing-md);
+        }
+
+        .cert-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: var(--spacing-md);
+        }
+
+        .cert-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: var(--radius-md);
+            padding: 1.5rem;
+            transition: all var(--transition-base);
+            position: relative;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .cert-card:hover {
+            transform: translateY(-4px);
+            border-color: rgba(65, 105, 255, 0.4);
+            box-shadow: 0 10px 30px rgba(65, 105, 255, 0.1);
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        .cert-placeholder-badge {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: rgba(245, 158, 11, 0.15);
+            color: var(--color-warning);
+            font-size: 0.65rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            padding: 0.25rem 0.5rem;
+            border-radius: 4px;
+            border: 1px solid rgba(245, 158, 11, 0.3);
+        }
+
+        .cert-icon {
+            width: 48px;
+            height: 48px;
+            background: linear-gradient(135deg, rgba(65, 105, 255, 0.15), rgba(121, 87, 255, 0.15));
+            border-radius: var(--radius-sm);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1rem;
+            font-size: 1.25rem;
+            color: var(--color-blue);
+        }
+
+        .cert-title {
+            font-family: var(--font-display);
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--color-white);
+            margin-bottom: 0.25rem;
+        }
+
+        .cert-issuer {
+            font-size: 0.875rem;
+            color: var(--color-gray);
+            margin-bottom: 1rem;
+        }
+
+        .cert-meta {
+            margin-top: auto;
+            padding-top: 1rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.8rem;
+        }
+
+        .cert-status {
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+            color: var(--color-gray);
+        }
+
+        .cert-status-dot {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background-color: var(--color-warning);
+        }
+
+        .cert-status-dot.active {
+            background-color: var(--color-success);
+        }
+
+        .cert-link {
+            color: var(--color-blue);
+            font-weight: 500;
+            font-size: 0.8rem;
+            display: flex;
+            align-items: center;
+            gap: 0.25rem;
+            transition: gap var(--transition-fast);
+        }
+
+        .cert-link:hover {
+            gap: 0.5rem;
+            color: var(--color-violet);
+        }
+
+        .trust-statement {
+            text-align: center;
+            margin-top: var(--spacing-md);
+            padding-top: var(--spacing-md);
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .trust-statement p {
+            font-family: var(--font-display);
+            font-size: 1.1rem;
+            font-weight: 500;
+            color: var(--color-white);
+            margin: 0 auto;
+            letter-spacing: 0.02em;
+        }
+
+        .trust-statement span {
+            color: var(--color-blue);
+        }
+
+        /* =========================================
+           10. SERVICES PAGE STYLES
            ========================================= */
         .page-header {
             background: var(--color-navy);
@@ -730,7 +893,7 @@
         }
 
         /* =========================================
-           10. ABOUT PAGE STYLES
+           11. ABOUT PAGE STYLES
            ========================================= */
         .value-card {
             background: var(--color-white);
@@ -791,7 +954,7 @@
         }
 
         /* =========================================
-           11. CONTACT PAGE STYLES
+           12. CONTACT PAGE STYLES
            ========================================= */
         .contact-grid {
             display: grid;
@@ -941,7 +1104,7 @@
         }
 
         /* =========================================
-           12. FOOTER & BACK TO TOP
+           13. FOOTER & BACK TO TOP
            ========================================= */
         .footer {
             background: var(--color-black);
@@ -1044,7 +1207,7 @@
         }
 
         /* =========================================
-           13. ANIMATIONS & REVEAL EFFECTS
+           14. ANIMATIONS & REVEAL EFFECTS
            ========================================= */
         .reveal {
             opacity: 0;
@@ -1058,7 +1221,7 @@
         }
 
         /* =========================================
-           14. RESPONSIVE DESIGN
+           15. RESPONSIVE DESIGN
            ========================================= */
         @media (max-width: 1024px) {
             .hero-visual { display: none; }
@@ -1096,12 +1259,13 @@
             .footer-bottom { flex-direction: column; text-align: center; }
             
             .milestone { flex-direction: column; gap: 0.5rem; }
+            .cert-meta { flex-direction: column; align-items: flex-start; gap: 0.5rem; }
         }
 
         @media (max-width: 480px) {
             .hero .flex { flex-direction: column; width: 100%; }
             .btn { width: 100%; }
-            .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+            .grid-2, .grid-3, .grid-4, .grid-5 { grid-template-columns: 1fr; }
         }
     </style>
 </head>
@@ -1236,37 +1400,37 @@
                             <div class="service-icon">🛒</div>
                             <h4>E-commerce & Marketplace</h4>
                             <p style="margin: 1rem 0;">Dominate Amazon, Walmart, and Shopify with optimized listings, PPC management, and conversion rate optimization.</p>
-                            <a href="#services" class="btn btn-secondary" style="padding: 0.75rem 1.5rem; font-size: 0.875rem;" data-nav>Learn More</a>
+                            <a href="#services" class="btn btn-secondary btn-sm" data-nav>Learn More</a>
                         </div>
                         <div class="service-card reveal">
                             <div class="service-icon">📱</div>
                             <h4>Social Media Marketing</h4>
                             <p style="margin: 1rem 0;">Build engaged communities and drive conversions across Instagram, TikTok, LinkedIn, and YouTube.</p>
-                            <a href="#services" class="btn btn-secondary" style="padding: 0.75rem 1.5rem; font-size: 0.875rem;" data-nav>Learn More</a>
+                            <a href="#services" class="btn btn-secondary btn-sm" data-nav>Learn More</a>
                         </div>
                         <div class="service-card reveal">
                             <div class="service-icon">🎯</div>
                             <h4>Paid Advertising</h4>
                             <p style="margin: 1rem 0;">High-ROI campaigns across Google Ads, Meta, and programmatic networks with advanced retargeting.</p>
-                            <a href="#services" class="btn btn-secondary" style="padding: 0.75rem 1.5rem; font-size: 0.875rem;" data-nav>Learn More</a>
+                            <a href="#services" class="btn btn-secondary btn-sm" data-nav>Learn More</a>
                         </div>
                         <div class="service-card reveal">
                             <div class="service-icon">📚</div>
                             <h4>Book & Author Marketing</h4>
                             <p style="margin: 1rem 0;">Specialized KDP marketing, launch campaigns, and reader acquisition strategies for publishing success.</p>
-                            <a href="#services" class="btn btn-secondary" style="padding: 0.75rem 1.5rem; font-size: 0.875rem;" data-nav>Learn More</a>
+                            <a href="#services" class="btn btn-secondary btn-sm" data-nav>Learn More</a>
                         </div>
                         <div class="service-card reveal">
                             <div class="service-icon">🎨</div>
                             <h4>Branding & Creative</h4>
                             <p style="margin: 1rem 0;">Award-winning brand identity, motion graphics, and content production that captures attention.</p>
-                            <a href="#services" class="btn btn-secondary" style="padding: 0.75rem 1.5rem; font-size: 0.875rem;" data-nav>Learn More</a>
+                            <a href="#services" class="btn btn-secondary btn-sm" data-nav>Learn More</a>
                         </div>
                         <div class="service-card reveal">
                             <div class="service-icon">🔍</div>
                             <h4>SEO & Content</h4>
                             <p style="margin: 1rem 0;">Technical and on-page SEO, strategic content marketing, and marketing automation systems.</p>
-                            <a href="#services" class="btn btn-secondary" style="padding: 0.75rem 1.5rem; font-size: 0.875rem;" data-nav>Learn More</a>
+                            <a href="#services" class="btn btn-secondary btn-sm" data-nav>Learn More</a>
                         </div>
                     </div>
                 </div>
@@ -1377,6 +1541,174 @@
                     <a href="#contact" class="btn btn-primary reveal" data-nav>Get Your Custom Growth Plan</a>
                 </div>
             </section>
+
+            <!-- =========================================
+                 CERTIFICATIONS, ACCREDITATIONS & LICENSES
+                 ========================================= -->
+            <section class="section certifications-section">
+                <div class="container">
+                    <div class="cert-header reveal">
+                        <h2>Certified Expertise. Trusted Standards. <span class="text-gradient">Proven Commitment.</span></h2>
+                        <p style="margin: 1.5rem auto 0;">Our commitment to professional excellence, industry standards, continuous learning and responsible business practices is reflected in our professional certifications, platform credentials and business registrations.</p>
+                    </div>
+
+                    <div class="cert-grid">
+                        <!-- Google Ads -->
+                        <div class="cert-card reveal">
+                            <span class="cert-placeholder-badge">Template Placeholder</span>
+                            <div class="cert-icon">G</div>
+                            <h4 class="cert-title">Google Ads Certified</h4>
+                            <p class="cert-issuer">Issued by Google</p>
+                            <div class="cert-meta">
+                                <div class="cert-status">
+                                    <span class="cert-status-dot"></span>
+                                    <span>Pending Verification</span>
+                                </div>
+                                <a href="#" class="cert-link">View Credential →</a>
+                            </div>
+                        </div>
+
+                        <!-- Google Analytics -->
+                        <div class="cert-card reveal">
+                            <span class="cert-placeholder-badge">Template Placeholder</span>
+                            <div class="cert-icon">GA</div>
+                            <h4 class="cert-title">Google Analytics Certified</h4>
+                            <p class="cert-issuer">Issued by Google</p>
+                            <div class="cert-meta">
+                                <div class="cert-status">
+                                    <span class="cert-status-dot"></span>
+                                    <span>Pending Verification</span>
+                                </div>
+                                <a href="#" class="cert-link">View Credential →</a>
+                            </div>
+                        </div>
+
+                        <!-- Meta -->
+                        <div class="cert-card reveal">
+                            <span class="cert-placeholder-badge">Template Placeholder</span>
+                            <div class="cert-icon">M</div>
+                            <h4 class="cert-title">Meta Certified Digital Marketing</h4>
+                            <p class="cert-issuer">Issued by Meta</p>
+                            <div class="cert-meta">
+                                <div class="cert-status">
+                                    <span class="cert-status-dot"></span>
+                                    <span>Pending Verification</span>
+                                </div>
+                                <a href="#" class="cert-link">View Credential →</a>
+                            </div>
+                        </div>
+
+                        <!-- Amazon -->
+                        <div class="cert-card reveal">
+                            <span class="cert-placeholder-badge">Template Placeholder</span>
+                            <div class="cert-icon">A</div>
+                            <h4 class="cert-title">Amazon Ads Partner</h4>
+                            <p class="cert-issuer">Issued by Amazon Advertising</p>
+                            <div class="cert-meta">
+                                <div class="cert-status">
+                                    <span class="cert-status-dot"></span>
+                                    <span>Pending Verification</span>
+                                </div>
+                                <a href="#" class="cert-link">View Credential →</a>
+                            </div>
+                        </div>
+
+                        <!-- HubSpot -->
+                        <div class="cert-card reveal">
+                            <span class="cert-placeholder-badge">Template Placeholder</span>
+                            <div class="cert-icon">H</div>
+                            <h4 class="cert-title">HubSpot Academy Certified</h4>
+                            <p class="cert-issuer">Issued by HubSpot</p>
+                            <div class="cert-meta">
+                                <div class="cert-status">
+                                    <span class="cert-status-dot"></span>
+                                    <span>Pending Verification</span>
+                                </div>
+                                <a href="#" class="cert-link">View Credential →</a>
+                            </div>
+                        </div>
+
+                        <!-- TikTok -->
+                        <div class="cert-card reveal">
+                            <span class="cert-placeholder-badge">Template Placeholder</span>
+                            <div class="cert-icon">T</div>
+                            <h4 class="cert-title">TikTok Academy Certified</h4>
+                            <p class="cert-issuer">Issued by TikTok</p>
+                            <div class="cert-meta">
+                                <div class="cert-status">
+                                    <span class="cert-status-dot"></span>
+                                    <span>Pending Verification</span>
+                                </div>
+                                <a href="#" class="cert-link">View Credential →</a>
+                            </div>
+                        </div>
+
+                        <!-- LinkedIn -->
+                        <div class="cert-card reveal">
+                            <span class="cert-placeholder-badge">Template Placeholder</span>
+                            <div class="cert-icon">in</div>
+                            <h4 class="cert-title">LinkedIn Marketing Certified</h4>
+                            <p class="cert-issuer">Issued by LinkedIn</p>
+                            <div class="cert-meta">
+                                <div class="cert-status">
+                                    <span class="cert-status-dot"></span>
+                                    <span>Pending Verification</span>
+                                </div>
+                                <a href="#" class="cert-link">View Credential →</a>
+                            </div>
+                        </div>
+
+                        <!-- Business Registration -->
+                        <div class="cert-card reveal">
+                            <span class="cert-placeholder-badge">Template Placeholder</span>
+                            <div class="cert-icon">🏢</div>
+                            <h4 class="cert-title">Business Registration & License</h4>
+                            <p class="cert-issuer">State / Federal Registry</p>
+                            <div class="cert-meta">
+                                <div class="cert-status">
+                                    <span class="cert-status-dot"></span>
+                                    <span>Pending Verification</span>
+                                </div>
+                                <a href="#" class="cert-link">View Credential →</a>
+                            </div>
+                        </div>
+
+                        <!-- Data Protection -->
+                        <div class="cert-card reveal">
+                            <span class="cert-placeholder-badge">Template Placeholder</span>
+                            <div class="cert-icon">🔒</div>
+                            <h4 class="cert-title">Data Protection Compliance</h4>
+                            <p class="cert-issuer">GDPR / CCPA Framework</p>
+                            <div class="cert-meta">
+                                <div class="cert-status">
+                                    <span class="cert-status-dot"></span>
+                                    <span>Pending Verification</span>
+                                </div>
+                                <a href="#" class="cert-link">View Credential →</a>
+                            </div>
+                        </div>
+
+                        <!-- Industry Membership -->
+                        <div class="cert-card reveal">
+                            <span class="cert-placeholder-badge">Template Placeholder</span>
+                            <div class="cert-icon">🏆</div>
+                            <h4 class="cert-title">Professional Industry Membership</h4>
+                            <p class="cert-issuer">Marketing Association</p>
+                            <div class="cert-meta">
+                                <div class="cert-status">
+                                    <span class="cert-status-dot"></span>
+                                    <span>Pending Verification</span>
+                                </div>
+                                <a href="#" class="cert-link">View Credential →</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="trust-statement reveal">
+                        <p>Professional Standards. <span>Transparent Partnerships.</span> Accountable Growth.</p>
+                    </div>
+                </div>
+            </section>
         </section>
 
         <!-- PAGE 2: SERVICES -->
@@ -1394,7 +1726,7 @@
                     <div class="service-category reveal">
                         <div class="flex-between" style="margin-bottom: 1rem; flex-wrap: wrap; gap: 1rem;">
                             <h3>🛒 E-commerce & Marketplace Marketing</h3>
-                            <a href="#contact" class="btn btn-primary" style="padding: 0.75rem 1.5rem; font-size: 0.875rem;" data-nav>Get Started</a>
+                            <a href="#contact" class="btn btn-primary btn-sm" data-nav>Get Started</a>
                         </div>
                         <p>Dominate digital shelf space and maximize profitability across major e-commerce platforms with data-driven strategies.</p>
                         <div class="service-list">
@@ -1413,7 +1745,7 @@
                     <div class="service-category reveal">
                         <div class="flex-between" style="margin-bottom: 1rem; flex-wrap: wrap; gap: 1rem;">
                             <h3>📚 Book & Author Marketing</h3>
-                            <a href="#contact" class="btn btn-primary" style="padding: 0.75rem 1.5rem; font-size: 0.875rem;" data-nav>Get Started</a>
+                            <a href="#contact" class="btn btn-primary btn-sm" data-nav>Get Started</a>
                         </div>
                         <p>Specialized marketing ecosystems designed to launch, position, and scale author brands and book sales.</p>
                         <div class="service-list">
@@ -1432,7 +1764,7 @@
                     <div class="service-category reveal">
                         <div class="flex-between" style="margin-bottom: 1rem; flex-wrap: wrap; gap: 1rem;">
                             <h3>📱 Social Media Marketing</h3>
-                            <a href="#contact" class="btn btn-primary" style="padding: 0.75rem 1.5rem; font-size: 0.875rem;" data-nav>Get Started</a>
+                            <a href="#contact" class="btn btn-primary btn-sm" data-nav>Get Started</a>
                         </div>
                         <p>Build authentic communities and drive measurable conversions through strategic social media presence.</p>
                         <div class="service-list">
@@ -1451,7 +1783,7 @@
                     <div class="service-category reveal">
                         <div class="flex-between" style="margin-bottom: 1rem; flex-wrap: wrap; gap: 1rem;">
                             <h3>🎯 Paid Advertising & Performance</h3>
-                            <a href="#contact" class="btn btn-primary" style="padding: 0.75rem 1.5rem; font-size: 0.875rem;" data-nav>Get Started</a>
+                            <a href="#contact" class="btn btn-primary btn-sm" data-nav>Get Started</a>
                         </div>
                         <p>High-ROI acquisition campaigns powered by advanced targeting, machine learning, and continuous optimization.</p>
                         <div class="service-list">
@@ -1470,7 +1802,7 @@
                     <div class="service-category reveal">
                         <div class="flex-between" style="margin-bottom: 1rem; flex-wrap: wrap; gap: 1rem;">
                             <h3>🎨 Branding & Creative Services</h3>
-                            <a href="#contact" class="btn btn-primary" style="padding: 0.75rem 1.5rem; font-size: 0.875rem;" data-nav>Get Started</a>
+                            <a href="#contact" class="btn btn-primary btn-sm" data-nav>Get Started</a>
                         </div>
                         <p>Craft compelling brand narratives and visual identities that resonate with your target audience and drive loyalty.</p>
                         <div class="service-list">
@@ -1489,7 +1821,7 @@
                     <div class="service-category reveal">
                         <div class="flex-between" style="margin-bottom: 1rem; flex-wrap: wrap; gap: 1rem;">
                             <h3>🔍 SEO & Content Marketing</h3>
-                            <a href="#contact" class="btn btn-primary" style="padding: 0.75rem 1.5rem; font-size: 0.875rem;" data-nav>Get Started</a>
+                            <a href="#contact" class="btn btn-primary btn-sm" data-nav>Get Started</a>
                         </div>
                         <p>Organic growth strategies that build long-term authority, drive qualified traffic, and nurture leads.</p>
                         <div class="service-list">
