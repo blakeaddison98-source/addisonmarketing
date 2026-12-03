@@ -1,2513 +1,472 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="A next-generation marketing studio combining strategy, creativity, technology, and performance marketing to accelerate business growth across the world's most powerful digital platforms.">
-    <meta name="keywords" content="digital marketing agency, e-commerce marketing, Amazon PPC, SEO, brand strategy, performance marketing">
-    <meta name="author" content="Nexus Growth Studio">
-    <meta name="theme-color" content="#080D1A">
-    
-    <!-- Open Graph Metadata -->
-    <meta property="og:title" content="Nexus Growth Studio | We Turn Ambitious Brands Into Market Leaders">
-    <meta property="og:description" content="A next-generation marketing studio combining strategy, creativity, technology and performance marketing to accelerate business growth.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://www.nexusgrowthstudio.com">
-    <meta property="og:image" content="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80">
-    
-    <!-- Canonical URL -->
-    <link rel="canonical" href="https://www.nexusgrowthstudio.com">
-    
-    <title>Nexus Growth Studio | Premium Digital Marketing Agency</title>
-    
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-    
-    <!-- Schema.org Markup -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "ProfessionalService",
-      "name": "Nexus Growth Studio",
-      "description": "A next-generation marketing studio combining strategy, creativity, technology and performance marketing.",
-      "url": "https://www.nexusgrowthstudio.com",
-      "telephone": "+1-800-555-0199",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "100 Innovation Drive",
-        "addressLocality": "New York",
-        "addressRegion": "NY",
-        "postalCode": "10001",
-        "addressCountry": "US"
-      },
-      "priceRange": "$$$"
-    }
-    </script>
-
-    <style>
-        /* =========================================
-           1. CSS VARIABLES & DESIGN TOKENS
-           ========================================= */
-        :root {
-            --color-navy: #080D1A;
-            --color-black: #090909;
-            --color-blue: #4169FF;
-            --color-violet: #7957FF;
-            --color-white: #FFFFFF;
-            --color-soft: #F5F6FA;
-            --color-gray: #9299AA;
-            --color-success: #10B981;
-            --color-error: #EF4444;
-            --color-warning: #F59E0B;
-            
-            --font-primary: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-            --font-display: 'Space Grotesk', 'Inter', sans-serif;
-            
-            --spacing-xs: clamp(0.5rem, 1vw, 0.75rem);
-            --spacing-sm: clamp(1rem, 2vw, 1.5rem);
-            --spacing-md: clamp(2rem, 4vw, 3rem);
-            --spacing-lg: clamp(4rem, 8vw, 6rem);
-            --spacing-xl: clamp(6rem, 12vw, 10rem);
-            
-            --radius-sm: 8px;
-            --radius-md: 16px;
-            --radius-lg: 24px;
-            --radius-full: 9999px;
-            
-            --shadow-sm: 0 4px 6px -1px rgba(8, 13, 26, 0.05);
-            --shadow-md: 0 10px 15px -3px rgba(8, 13, 26, 0.08);
-            --shadow-lg: 0 20px 25px -5px rgba(8, 13, 26, 0.12);
-            --shadow-glow: 0 0 40px rgba(65, 105, 255, 0.15);
-            
-            --transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
-            --transition-base: 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-            --transition-slow: 0.6s cubic-bezier(0.4, 0, 0.2, 1);
-        }
-
-        /* =========================================
-           2. GLOBAL RESET & BASE STYLES
-           ========================================= */
-        *, *::before, *::after {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
-        html {
-            scroll-behavior: smooth;
-            font-size: 16px;
-        }
-
-        @media (prefers-reduced-motion: reduce) {
-            html { scroll-behavior: auto; }
-            *, *::before, *::after {
-                animation-duration: 0.01ms !important;
-                animation-iteration-count: 1 !important;
-                transition-duration: 0.01ms !important;
-            }
-        }
-
-        body {
-            font-family: var(--font-primary);
-            background-color: var(--color-soft);
-            color: var(--color-navy);
-            line-height: 1.6;
-            overflow-x: hidden;
-            -webkit-font-smoothing: antialiased;
-            -moz-osx-font-smoothing: grayscale;
-        }
-
-        h1, h2, h3, h4, h5, h6 {
-            font-family: var(--font-display);
-            font-weight: 700;
-            line-height: 1.1;
-            letter-spacing: -0.02em;
-        }
-
-        h1 { font-size: clamp(2.5rem, 6vw, 4.5rem); }
-        h2 { font-size: clamp(2rem, 4vw, 3.5rem); }
-        h3 { font-size: clamp(1.5rem, 3vw, 2.25rem); }
-        h4 { font-size: clamp(1.25rem, 2vw, 1.5rem); }
-
-        p {
-            font-size: clamp(1rem, 1.2vw, 1.125rem);
-            color: var(--color-gray);
-            max-width: 65ch;
-        }
-
-        a {
-            text-decoration: none;
-            color: inherit;
-            transition: color var(--transition-fast);
-        }
-
-        img {
-            max-width: 100%;
-            height: auto;
-            display: block;
-        }
-
-        ul { list-style: none; }
-
-        /* =========================================
-           3. UTILITY CLASSES
-           ========================================= */
-        .container {
-            width: 100%;
-            max-width: 1400px;
-            margin: 0 auto;
-            padding: 0 var(--spacing-sm);
-        }
-
-        .section {
-            padding: var(--spacing-lg) 0;
-            position: relative;
-        }
-
-        .section-dark {
-            background-color: var(--color-navy);
-            color: var(--color-white);
-        }
-
-        .section-dark p { color: var(--color-gray); }
-
-        .text-gradient {
-            background: linear-gradient(135deg, var(--color-blue), var(--color-violet));
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-        }
-
-        .glass {
-            background: rgba(255, 255, 255, 0.7);
-            backdrop-filter: blur(12px);
-            -webkit-backdrop-filter: blur(12px);
-            border: 1px solid rgba(255, 255, 255, 0.3);
-        }
-
-        .glass-dark {
-            background: rgba(255, 255, 255, 0.03);
-            backdrop-filter: blur(12px);
-            -webkit-backdrop-filter: blur(12px);
-            border: 1px solid rgba(255, 255, 255, 0.08);
-        }
-
-        .grid {
-            display: grid;
-            gap: var(--spacing-md);
-        }
-
-        .grid-2 { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
-        .grid-3 { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
-        .grid-4 { grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
-        .grid-5 { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
-
-        .flex {
-            display: flex;
-            gap: var(--spacing-sm);
-        }
-
-        .flex-center {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-
-        .flex-between {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-        }
-
-        /* =========================================
-           4. BUTTONS & INTERACTIVE ELEMENTS
-           ========================================= */
-        .btn {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 0.5rem;
-            padding: 1rem 2rem;
-            font-family: var(--font-display);
-            font-weight: 600;
-            font-size: 1rem;
-            border-radius: var(--radius-full);
-            border: none;
-            cursor: pointer;
-            transition: all var(--transition-base);
-            position: relative;
-            overflow: hidden;
-        }
-
-        .btn-primary {
-            background: linear-gradient(135deg, var(--color-blue), var(--color-violet));
-            color: var(--color-white);
-            box-shadow: 0 4px 15px rgba(65, 105, 255, 0.3);
-        }
-
-        .btn-primary:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 8px 25px rgba(65, 105, 255, 0.4);
-        }
-
-        .btn-secondary {
-            background: transparent;
-            color: var(--color-navy);
-            border: 2px solid var(--color-navy);
-        }
-
-        .section-dark .btn-secondary {
-            color: var(--color-white);
-            border-color: rgba(255, 255, 255, 0.3);
-        }
-
-        .btn-secondary:hover {
-            background: var(--color-navy);
-            color: var(--color-white);
-        }
-
-        .section-dark .btn-secondary:hover {
-            background: var(--color-white);
-            color: var(--color-navy);
-        }
-
-        .btn-sm {
-            padding: 0.5rem 1rem;
-            font-size: 0.875rem;
-        }
-
-        /* =========================================
-           5. PRELOADER
-           ========================================= */
-        #preloader {
-            position: fixed;
-            inset: 0;
-            background: var(--color-navy);
-            z-index: 9999;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            transition: opacity 0.6s ease, visibility 0.6s ease;
-        }
-
-        #preloader.hidden {
-            opacity: 0;
-            visibility: hidden;
-        }
-
-        .loader {
-            width: 48px;
-            height: 48px;
-            border: 3px solid rgba(255, 255, 255, 0.1);
-            border-top-color: var(--color-blue);
-            border-radius: 50%;
-            animation: spin 1s linear infinite;
-        }
-
-        @keyframes spin { to { transform: rotate(360deg); } }
-
-        /* =========================================
-           6. NAVIGATION
-           ========================================= */
-        .header {
-            position: fixed;
-            top: 0;
-            left: 0;
-            right: 0;
-            z-index: 1000;
-            padding: 1rem 0;
-            transition: all var(--transition-base);
-        }
-
-        .header.scrolled {
-            background: rgba(245, 246, 250, 0.85);
-            backdrop-filter: blur(12px);
-            border-bottom: 1px solid rgba(8, 13, 26, 0.05);
-            padding: 0.75rem 0;
-        }
-
-        .header.scrolled .nav-link { color: var(--color-navy); }
-        .header.scrolled .logo { color: var(--color-navy); }
-
-        .nav-container {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-        }
-
-        .logo {
-            font-family: var(--font-display);
-            font-size: 1.5rem;
-            font-weight: 700;
-            color: var(--color-white);
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-        }
-
-        .logo-icon {
-            width: 32px;
-            height: 32px;
-            background: linear-gradient(135deg, var(--color-blue), var(--color-violet));
-            border-radius: 8px;
-        }
-
-        .nav-menu {
-            display: flex;
-            align-items: center;
-            gap: 2.5rem;
-        }
-
-        .nav-link {
-            font-weight: 500;
-            color: rgba(255, 255, 255, 0.8);
-            position: relative;
-            padding: 0.5rem 0;
-        }
-
-        .nav-link::after {
-            content: '';
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            width: 0;
-            height: 2px;
-            background: linear-gradient(90deg, var(--color-blue), var(--color-violet));
-            transition: width var(--transition-base);
-        }
-
-        .nav-link:hover::after,
-        .nav-link.active::after {
-            width: 100%;
-        }
-
-        .nav-link.active {
-            color: var(--color-white);
-            font-weight: 600;
-        }
-
-        .header.scrolled .nav-link.active { color: var(--color-navy); }
-
-        .mobile-toggle {
-            display: none;
-            flex-direction: column;
-            gap: 5px;
-            cursor: pointer;
-            padding: 0.5rem;
-            z-index: 1001;
-        }
-
-        .mobile-toggle span {
-            display: block;
-            width: 24px;
-            height: 2px;
-            background: var(--color-white);
-            transition: all var(--transition-base);
-        }
-
-        .header.scrolled .mobile-toggle span { background: var(--color-navy); }
-
-        .mobile-toggle.active span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
-        .mobile-toggle.active span:nth-child(2) { opacity: 0; }
-        .mobile-toggle.active span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
-
-        /* =========================================
-           7. PAGE TRANSITIONS & ROUTING
-           ========================================= */
-        .page {
-            display: none;
-            opacity: 0;
-            transform: translateY(20px);
-            transition: opacity 0.5s ease, transform 0.5s ease;
-            padding-top: 80px;
-        }
-
-        .page.active {
-            display: block;
-            opacity: 1;
-            transform: translateY(0);
-        }
-
-        /* =========================================
-           8. HOME PAGE STYLES
-           ========================================= */
-        .hero {
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            background: var(--color-navy);
-            position: relative;
-            overflow: hidden;
-            padding-top: 80px;
-        }
-
-        .hero-bg {
-            position: absolute;
-            inset: 0;
-            background: 
-                radial-gradient(circle at 20% 50%, rgba(65, 105, 255, 0.15) 0%, transparent 50%),
-                radial-gradient(circle at 80% 80%, rgba(121, 87, 255, 0.15) 0%, transparent 50%);
-            z-index: 1;
-        }
-
-        .hero-grid {
-            position: absolute;
-            inset: 0;
-            background-image: 
-                linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
-            background-size: 50px 50px;
-            z-index: 1;
-        }
-
-        .hero-content {
-            position: relative;
-            z-index: 2;
-            max-width: 800px;
-        }
-
-        .hero h1 {
-            color: var(--color-white);
-            margin-bottom: var(--spacing-sm);
-        }
-
-        .hero p {
-            color: var(--color-gray);
-            font-size: clamp(1.125rem, 1.5vw, 1.25rem);
-            margin-bottom: var(--spacing-md);
-        }
-
-        .hero-visual {
-            position: absolute;
-            right: -10%;
-            top: 50%;
-            transform: translateY(-50%);
-            width: 50%;
-            height: 80%;
-            background: linear-gradient(135deg, rgba(65, 105, 255, 0.1), rgba(121, 87, 255, 0.1));
-            border-radius: var(--radius-lg);
-            backdrop-filter: blur(20px);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            z-index: 1;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-
-        .hero-visual::before {
-            content: '';
-            width: 300px;
-            height: 300px;
-            background: linear-gradient(135deg, var(--color-blue), var(--color-violet));
-            border-radius: 50%;
-            filter: blur(60px);
-            opacity: 0.5;
-            animation: pulse 4s ease-in-out infinite;
-        }
-
-        @keyframes pulse {
-            0%, 100% { transform: scale(1); opacity: 0.5; }
-            50% { transform: scale(1.1); opacity: 0.7; }
-        }
-
-        .trust-section {
-            background: var(--color-white);
-            padding: var(--spacing-md) 0;
-            border-bottom: 1px solid rgba(8, 13, 26, 0.05);
-        }
-
-        .trust-logos {
-            display: flex;
-            align-items: center;
-            justify-content: space-around;
-            flex-wrap: wrap;
-            gap: 2rem;
-            opacity: 0.6;
-        }
-
-        .trust-logo {
-            font-family: var(--font-display);
-            font-weight: 700;
-            font-size: 1.25rem;
-            color: var(--color-gray);
-            letter-spacing: -0.02em;
-        }
-
-        .metric-card {
-            background: var(--color-white);
-            padding: var(--spacing-md);
-            border-radius: var(--radius-md);
-            text-align: center;
-            box-shadow: var(--shadow-sm);
-            transition: transform var(--transition-base);
-        }
-
-        .metric-card:hover { transform: translateY(-5px); }
-
-        .metric-number {
-            font-family: var(--font-display);
-            font-size: clamp(2.5rem, 4vw, 3.5rem);
-            font-weight: 700;
-            background: linear-gradient(135deg, var(--color-blue), var(--color-violet));
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            margin-bottom: 0.5rem;
-        }
-
-        .service-card {
-            background: var(--color-white);
-            padding: var(--spacing-md);
-            border-radius: var(--radius-md);
-            border: 1px solid rgba(8, 13, 26, 0.05);
-            transition: all var(--transition-base);
-            position: relative;
-            overflow: hidden;
-        }
-
-        .service-card::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 4px;
-            background: linear-gradient(90deg, var(--color-blue), var(--color-violet));
-            transform: scaleX(0);
-            transform-origin: left;
-            transition: transform var(--transition-base);
-        }
-
-        .service-card:hover {
-            transform: translateY(-8px);
-            box-shadow: var(--shadow-lg);
-        }
-
-        .service-card:hover::before { transform: scaleX(1); }
-
-        .service-icon {
-            width: 56px;
-            height: 56px;
-            background: linear-gradient(135deg, rgba(65, 105, 255, 0.1), rgba(121, 87, 255, 0.1));
-            border-radius: var(--radius-sm);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin-bottom: 1.5rem;
-            font-size: 1.5rem;
-        }
-
-        .case-study-card {
-            position: relative;
-            border-radius: var(--radius-md);
-            overflow: hidden;
-            aspect-ratio: 16/10;
-            cursor: pointer;
-        }
-
-        .case-study-card img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            transition: transform var(--transition-slow);
-        }
-
-        .case-study-card:hover img { transform: scale(1.05); }
-
-        .case-study-overlay {
-            position: absolute;
-            inset: 0;
-            background: linear-gradient(to top, rgba(8, 13, 26, 0.9), transparent);
-            display: flex;
-            flex-direction: column;
-            justify-content: flex-end;
-            padding: var(--spacing-md);
-            color: var(--color-white);
-        }
-
-        .process-step {
-            position: relative;
-            padding-left: 3rem;
-            padding-bottom: var(--spacing-md);
-            border-left: 2px solid rgba(65, 105, 255, 0.2);
-        }
-
-        .process-step::before {
-            content: attr(data-step);
-            position: absolute;
-            left: -1rem;
-            top: 0;
-            width: 2rem;
-            height: 2rem;
-            background: var(--color-blue);
-            color: var(--color-white);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-weight: 700;
-            font-size: 0.875rem;
-        }
-
-        .testimonial-card {
-            background: var(--color-white);
-            padding: var(--spacing-md);
-            border-radius: var(--radius-md);
-            box-shadow: var(--shadow-sm);
-            position: relative;
-        }
-
-        .testimonial-card::before {
-            content: '"';
-            position: absolute;
-            top: 1rem;
-            right: 2rem;
-            font-size: 4rem;
-            font-family: var(--font-display);
-            color: rgba(65, 105, 255, 0.1);
-            line-height: 1;
-        }
-
-        /* =========================================
-           9. CERTIFICATIONS SECTION STYLES
-           ========================================= */
-        .certifications-section {
-            background: linear-gradient(180deg, var(--color-navy) 0%, #0c1224 100%);
-            position: relative;
-            overflow: hidden;
-        }
-
-        .certifications-section::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 50%;
-            transform: translateX(-50%);
-            width: 80%;
-            height: 1px;
-            background: linear-gradient(90deg, transparent, var(--color-blue), var(--color-violet), transparent);
-        }
-
-        .cert-header {
-            text-align: center;
-            max-width: 800px;
-            margin: 0 auto var(--spacing-md);
-        }
-
-        .cert-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-            gap: 1.5rem;
-            margin-bottom: var(--spacing-md);
-        }
-
-        .cert-card {
-            background: rgba(255, 255, 255, 0.03);
-            border: 1px solid rgba(255, 255, 255, 0.08);
-            border-radius: var(--radius-md);
-            padding: 1.5rem;
-            transition: all var(--transition-base);
-            position: relative;
-            display: flex;
-            flex-direction: column;
-        }
-
-        .cert-card:hover {
-            transform: translateY(-4px);
-            border-color: rgba(65, 105, 255, 0.4);
-            box-shadow: 0 10px 30px rgba(65, 105, 255, 0.1);
-            background: rgba(255, 255, 255, 0.05);
-        }
-
-        .cert-placeholder-badge {
-            position: absolute;
-            top: 1rem;
-            right: 1rem;
-            background: rgba(245, 158, 11, 0.15);
-            color: var(--color-warning);
-            font-size: 0.65rem;
-            font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            padding: 0.25rem 0.5rem;
-            border-radius: 4px;
-            border: 1px solid rgba(245, 158, 11, 0.3);
-        }
-
-        .cert-icon {
-            width: 48px;
-            height: 48px;
-            background: linear-gradient(135deg, rgba(65, 105, 255, 0.15), rgba(121, 87, 255, 0.15));
-            border-radius: var(--radius-sm);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin-bottom: 1rem;
-            font-size: 1.25rem;
-            color: var(--color-blue);
-        }
-
-        .cert-title {
-            font-family: var(--font-display);
-            font-size: 1.1rem;
-            font-weight: 600;
-            color: var(--color-white);
-            margin-bottom: 0.25rem;
-        }
-
-        .cert-issuer {
-            font-size: 0.875rem;
-            color: var(--color-gray);
-            margin-bottom: 1rem;
-        }
-
-        .cert-meta {
-            margin-top: auto;
-            padding-top: 1rem;
-            border-top: 1px solid rgba(255, 255, 255, 0.08);
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            font-size: 0.8rem;
-        }
-
-        .cert-status {
-            display: flex;
-            align-items: center;
-            gap: 0.4rem;
-            color: var(--color-gray);
-        }
-
-        .cert-status-dot {
-            width: 6px;
-            height: 6px;
-            border-radius: 50%;
-            background-color: var(--color-warning);
-        }
-
-        .cert-status-dot.active {
-            background-color: var(--color-success);
-        }
-
-        .cert-link {
-            color: var(--color-blue);
-            font-weight: 500;
-            font-size: 0.8rem;
-            display: flex;
-            align-items: center;
-            gap: 0.25rem;
-            transition: gap var(--transition-fast);
-        }
-
-        .cert-link:hover {
-            gap: 0.5rem;
-            color: var(--color-violet);
-        }
-
-        .trust-statement {
-            text-align: center;
-            margin-top: var(--spacing-md);
-            padding-top: var(--spacing-md);
-            border-top: 1px solid rgba(255, 255, 255, 0.08);
-        }
-
-        .trust-statement p {
-            font-family: var(--font-display);
-            font-size: 1.1rem;
-            font-weight: 500;
-            color: var(--color-white);
-            margin: 0 auto;
-            letter-spacing: 0.02em;
-        }
-
-        .trust-statement span {
-            color: var(--color-blue);
-        }
-
-        /* =========================================
-           10. SERVICES PAGE STYLES
-           ========================================= */
-        .page-header {
-            background: var(--color-navy);
-            color: var(--color-white);
-            padding: calc(var(--spacing-xl) + 80px) 0 var(--spacing-lg);
-            text-align: center;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .page-header::before {
-            content: '';
-            position: absolute;
-            inset: 0;
-            background: radial-gradient(circle at 50% 50%, rgba(65, 105, 255, 0.1) 0%, transparent 70%);
-        }
-
-        .page-header h1 { margin-bottom: 1rem; }
-        .page-header p { margin: 0 auto; color: var(--color-gray); }
-
-        .service-category {
-            background: var(--color-white);
-            border-radius: var(--radius-lg);
-            padding: var(--spacing-md);
-            margin-bottom: var(--spacing-md);
-            border: 1px solid rgba(8, 13, 26, 0.05);
-        }
-
-        .service-list {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 1rem;
-            margin-top: 1.5rem;
-        }
-
-        .service-item {
-            display: flex;
-            align-items: flex-start;
-            gap: 0.75rem;
-            padding: 1rem;
-            background: var(--color-soft);
-            border-radius: var(--radius-sm);
-            transition: all var(--transition-fast);
-        }
-
-        .service-item:hover {
-            background: rgba(65, 105, 255, 0.05);
-            transform: translateX(4px);
-        }
-
-        .service-item::before {
-            content: '→';
-            color: var(--color-blue);
-            font-weight: 700;
-        }
-
-        .ecosystem-section {
-            background: linear-gradient(135deg, var(--color-navy), #1a1f35);
-            color: var(--color-white);
-            border-radius: var(--radius-lg);
-            padding: var(--spacing-lg);
-            text-align: center;
-            margin-top: var(--spacing-lg);
-        }
-
-        /* =========================================
-           11. ABOUT PAGE STYLES
-           ========================================= */
-        .value-card {
-            background: var(--color-white);
-            padding: var(--spacing-md);
-            border-radius: var(--radius-md);
-            text-align: center;
-            border: 1px solid rgba(8, 13, 26, 0.05);
-        }
-
-        .value-icon {
-            width: 64px;
-            height: 64px;
-            margin: 0 auto 1.5rem;
-            background: linear-gradient(135deg, var(--color-blue), var(--color-violet));
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: var(--color-white);
-            font-size: 1.5rem;
-        }
-
-        .team-card {
-            background: var(--color-white);
-            border-radius: var(--radius-md);
-            overflow: hidden;
-            box-shadow: var(--shadow-sm);
-            transition: transform var(--transition-base);
-        }
-
-        .team-card:hover { transform: translateY(-8px); }
-
-        .team-image {
-            width: 100%;
-            aspect-ratio: 1;
-            object-fit: cover;
-            background: linear-gradient(135deg, var(--color-soft), #e2e8f0);
-        }
-
-        .team-info {
-            padding: 1.5rem;
-            text-align: center;
-        }
-
-        .milestone {
-            display: flex;
-            gap: 2rem;
-            padding: 2rem 0;
-            border-bottom: 1px solid rgba(8, 13, 26, 0.1);
-        }
-
-        .milestone-year {
-            font-family: var(--font-display);
-            font-size: 1.5rem;
-            font-weight: 700;
-            color: var(--color-blue);
-            min-width: 100px;
-        }
-
-        /* =========================================
-           12. CONTACT PAGE STYLES
-           ========================================= */
-        .contact-grid {
-            display: grid;
-            grid-template-columns: 1fr 1.5fr;
-            gap: var(--spacing-lg);
-            align-items: start;
-        }
-
-        .contact-info-card {
-            background: var(--color-navy);
-            color: var(--color-white);
-            padding: var(--spacing-md);
-            border-radius: var(--radius-lg);
-            position: sticky;
-            top: 100px;
-        }
-
-        .contact-info-card p { color: var(--color-gray); }
-
-        .contact-detail {
-            display: flex;
-            align-items: center;
-            gap: 1rem;
-            margin-bottom: 1.5rem;
-        }
-
-        .contact-icon {
-            width: 48px;
-            height: 48px;
-            background: rgba(255, 255, 255, 0.1);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-
-        .form-group {
-            margin-bottom: 1.5rem;
-        }
-
-        .form-label {
-            display: block;
-            font-weight: 500;
-            margin-bottom: 0.5rem;
-            color: var(--color-navy);
-            font-size: 0.875rem;
-        }
-
-        .form-input,
-        .form-select,
-        .form-textarea {
-            width: 100%;
-            padding: 1rem;
-            border: 2px solid rgba(8, 13, 26, 0.1);
-            border-radius: var(--radius-sm);
-            font-family: var(--font-primary);
-            font-size: 1rem;
-            transition: all var(--transition-fast);
-            background: var(--color-white);
-        }
-
-        .form-input:focus,
-        .form-select:focus,
-        .form-textarea:focus {
-            outline: none;
-            border-color: var(--color-blue);
-            box-shadow: 0 0 0 4px rgba(65, 105, 255, 0.1);
-        }
-
-        .form-textarea {
-            min-height: 150px;
-            resize: vertical;
-        }
-
-        .form-error {
-            color: var(--color-error);
-            font-size: 0.875rem;
-            margin-top: 0.25rem;
-            display: none;
-        }
-
-        .form-group.error .form-input,
-        .form-group.error .form-select,
-        .form-group.error .form-textarea {
-            border-color: var(--color-error);
-        }
-
-        .form-group.error .form-error { display: block; }
-
-        .form-success {
-            background: rgba(16, 185, 129, 0.1);
-            border: 1px solid var(--color-success);
-            color: var(--color-success);
-            padding: 1rem;
-            border-radius: var(--radius-sm);
-            margin-bottom: 1.5rem;
-            display: none;
-        }
-
-        .form-disclaimer {
-            font-size: 0.875rem;
-            color: var(--color-gray);
-            margin-top: 1rem;
-            font-style: italic;
-        }
-
-        .faq-item {
-            border-bottom: 1px solid rgba(8, 13, 26, 0.1);
-        }
-
-        .faq-question {
-            width: 100%;
-            text-align: left;
-            padding: 1.5rem 0;
-            background: none;
-            border: none;
-            font-family: var(--font-display);
-            font-size: 1.125rem;
-            font-weight: 600;
-            cursor: pointer;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            color: var(--color-navy);
-        }
-
-        .faq-question::after {
-            content: '+';
-            font-size: 1.5rem;
-            color: var(--color-blue);
-            transition: transform var(--transition-fast);
-        }
-
-        .faq-item.active .faq-question::after {
-            transform: rotate(45deg);
-        }
-
-        .faq-answer {
-            max-height: 0;
-            overflow: hidden;
-            transition: max-height var(--transition-base);
-        }
-
-        .faq-answer-content {
-            padding-bottom: 1.5rem;
-            color: var(--color-gray);
-        }
-
-        /* =========================================
-           13. FOOTER & BACK TO TOP
-           ========================================= */
-        .footer {
-            background: var(--color-black);
-            color: var(--color-white);
-            padding: var(--spacing-lg) 0 var(--spacing-md);
-        }
-
-        .footer-grid {
-            display: grid;
-            grid-template-columns: 2fr 1fr 1fr 1fr;
-            gap: var(--spacing-md);
-            margin-bottom: var(--spacing-md);
-        }
-
-        .footer-brand p {
-            color: var(--color-gray);
-            margin-top: 1rem;
-            max-width: 300px;
-        }
-
-        .footer-title {
-            font-family: var(--font-display);
-            font-weight: 600;
-            margin-bottom: 1.5rem;
-            color: var(--color-white);
-        }
-
-        .footer-links li {
-            margin-bottom: 0.75rem;
-        }
-
-        .footer-links a {
-            color: var(--color-gray);
-            transition: color var(--transition-fast);
-        }
-
-        .footer-links a:hover { color: var(--color-blue); }
-
-        .footer-bottom {
-            border-top: 1px solid rgba(255, 255, 255, 0.1);
-            padding-top: var(--spacing-md);
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 1rem;
-            color: var(--color-gray);
-            font-size: 0.875rem;
-        }
-
-        .social-links {
-            display: flex;
-            gap: 1rem;
-        }
-
-        .social-link {
-            width: 40px;
-            height: 40px;
-            border-radius: 50%;
-            background: rgba(255, 255, 255, 0.1);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            transition: all var(--transition-fast);
-        }
-
-        .social-link:hover {
-            background: var(--color-blue);
-            transform: translateY(-3px);
-        }
-
-        .back-to-top {
-            position: fixed;
-            bottom: 2rem;
-            right: 2rem;
-            width: 48px;
-            height: 48px;
-            background: linear-gradient(135deg, var(--color-blue), var(--color-violet));
-            color: var(--color-white);
-            border: none;
-            border-radius: 50%;
-            cursor: pointer;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            opacity: 0;
-            visibility: hidden;
-            transition: all var(--transition-base);
-            z-index: 999;
-            box-shadow: var(--shadow-md);
-        }
-
-        .back-to-top.visible {
-            opacity: 1;
-            visibility: visible;
-        }
-
-        .back-to-top:hover {
-            transform: translateY(-4px);
-        }
-
-        /* =========================================
-           14. ANIMATIONS & REVEAL EFFECTS
-           ========================================= */
-        .reveal {
-            opacity: 0;
-            transform: translateY(30px);
-            transition: opacity 0.6s ease, transform 0.6s ease;
-        }
-
-        .reveal.visible {
-            opacity: 1;
-            transform: translateY(0);
-        }
-
-        /* =========================================
-           15. RESPONSIVE DESIGN
-           ========================================= */
-        @media (max-width: 1024px) {
-            .hero-visual { display: none; }
-            .hero-content { max-width: 100%; text-align: center; }
-            .hero .flex { justify-content: center; }
-            .contact-grid { grid-template-columns: 1fr; }
-            .contact-info-card { position: static; }
-            .footer-grid { grid-template-columns: 1fr 1fr; }
-        }
-
-        @media (max-width: 768px) {
-            .mobile-toggle { display: flex; }
-            
-            .nav-menu {
-                position: fixed;
-                top: 0;
-                right: -100%;
-                width: 80%;
-                max-width: 400px;
-                height: 100vh;
-                background: var(--color-navy);
-                flex-direction: column;
-                padding: 6rem 2rem 2rem;
-                gap: 1.5rem;
-                transition: right var(--transition-base);
-                box-shadow: -10px 0 30px rgba(0,0,0,0.3);
-            }
-
-            .nav-menu.active { right: 0; }
-            .nav-link { color: var(--color-white); font-size: 1.25rem; }
-            
-            .footer-grid { grid-template-columns: 1fr; text-align: center; }
-            .footer-brand p { margin: 1rem auto; }
-            .social-links { justify-content: center; }
-            .footer-bottom { flex-direction: column; text-align: center; }
-            
-            .milestone { flex-direction: column; gap: 0.5rem; }
-            .cert-meta { flex-direction: column; align-items: flex-start; gap: 0.5rem; }
-        }
-
-        @media (max-width: 480px) {
-            .hero .flex { flex-direction: column; width: 100%; }
-            .btn { width: 100%; }
-            .grid-2, .grid-3, .grid-4, .grid-5 { grid-template-columns: 1fr; }
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Global Elite Marketing Studio — Strategic Growth &amp; Brand Marketing</title>
+<meta name="description" content="A marketing studio combining strategy, creative and performance marketing to help ambitious businesses grow.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Global Elite Marketing Studio">
+<meta property="og:description" content="Strategic intelligence, creative excellence and performance-driven marketing.">
+<meta name="theme-color" content="#080D1A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' fill='%23080D1A'/%3E%3Cpath d='M8 30L20 8l12 22h-7l-5-10-5 10z' fill='%234169FF'/%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Global Elite Marketing Studio","description":"Marketing studio offering strategy, creative and performance marketing services."}</script>
+<style>
+:root{--navy:#080D1A;--black:#090B10;--blue:#4169FF;--violet:#7957FF;--white:#fff;--cloud:#F3F5F9;--slate:#8992A5;--soft:#DCE6FF;--ink:#4d5669;
+--sans:"Avenir Next","Century Gothic",Futura,"Segoe UI",system-ui,sans-serif;--serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;--mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+--gut:clamp(1.15rem,5vw,5rem);--sec:clamp(4.5rem,10vw,9rem);--max:1440px}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:400 1rem/1.65 var(--sans);color:var(--navy);background:var(--white);overflow-x:clip}
+a{color:inherit;text-decoration:none}ul,ol{list-style:none}svg{display:block;max-width:100%}
+button,input,select,textarea{font:inherit;color:inherit}button{background:none;border:0;cursor:pointer}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+h1,h2,h3,h4{line-height:1.05;font-weight:600;letter-spacing:-.03em;overflow-wrap:break-word}
+h1{font-size:clamp(2.4rem,7.2vw,6.6rem)}h2{font-size:clamp(2rem,4.8vw,4.4rem)}h3{font-size:clamp(1.3rem,2.2vw,1.9rem)}
+.serif{font-family:var(--serif);font-weight:400;font-style:italic}
+.label{font:500 .72rem/1.4 var(--mono);letter-spacing:.16em;text-transform:uppercase}
+.lead{font-size:clamp(1.05rem,1.5vw,1.3rem);max-width:38em;opacity:.8}
+.wrap{width:100%;max-width:var(--max);margin-inline:auto;padding-inline:var(--gut)}
+.sec{padding-block:var(--sec);position:relative}
+.dark{background:var(--navy);color:#fff}.obsidian{background:var(--black);color:#fff}.cloud{background:var(--cloud)}
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(1.5rem,4vw,4rem)}.grid>*{min-width:0}
+.head{display:grid;gap:1.25rem;margin-bottom:clamp(2.5rem,5vw,4.5rem)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:1rem;min-height:52px;padding:.8rem 1.6rem;border:1px solid currentColor;font-weight:600;font-size:.92rem;transition:transform .25s,background .25s,color .25s}
+.btn::after{content:"→"}.btn:hover{transform:translateY(-3px)}.btn:active{transform:scale(.98)}
+.btn.primary{background:var(--blue);border-color:var(--blue);color:#fff}.btn.light{background:#fff;color:var(--navy);border-color:#fff}
+.btns{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
+.tlink{display:inline-block;padding:.6rem 0;border-bottom:1px solid;font-weight:600}
+.skip{position:absolute;left:-999px;top:0;background:#fff;color:var(--navy);padding:1rem;z-index:200}.skip:focus{left:1rem}
+
+/* NAV */
+.nav{position:fixed;inset:0 0 auto;z-index:100;color:#fff;border-bottom:1px solid transparent;transition:background .3s,border-color .3s}
+.nav.solid,.nav.open{background:rgba(8,13,26,.9);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:#ffffff1f}
+body[data-page=services] .nav:not(.solid):not(.open){color:var(--navy)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.logo{display:flex;align-items:center;gap:.7rem;font-weight:700;letter-spacing:.12em;font-size:.82rem;line-height:1.2;text-transform:uppercase}
+.logo svg{width:36px;height:36px;flex:none}.logo small{display:block;font:400 .6rem var(--mono);letter-spacing:.24em;opacity:.7}
+.burger{width:48px;height:48px;display:grid;place-content:center;gap:7px;color:inherit}
+.burger i{display:block;width:26px;height:2px;background:currentColor;transition:transform .3s}
+.open .burger i:first-child{transform:translateY(4.5px) rotate(45deg)}.open .burger i:last-child{transform:translateY(-4.5px) rotate(-45deg)}
+.menu{position:absolute;top:78px;inset-inline:0;background:var(--navy);color:#fff;height:calc(100dvh - 78px);overflow:auto;padding:2rem var(--gut);display:flex;flex-direction:column;gap:.4rem;visibility:hidden;opacity:0;transform:translateY(-12px);transition:.35s}
+.open .menu{visibility:visible;opacity:1;transform:none}
+.menu a:not(.btn){font-size:2rem;padding:.5rem 0;border-bottom:1px solid #ffffff18}
+.menu a[aria-current]{color:#8fa8ff}.menu .btn{margin-top:1.5rem}
+@media(min-width:960px){.burger{display:none}.menu{position:static;height:auto;flex-direction:row;align-items:center;gap:2.2rem;background:none;color:inherit;visibility:visible;opacity:1;transform:none;padding:0;overflow:visible}
+.menu a:not(.btn){font-size:.9rem;border:0;position:relative}.menu a[aria-current]{color:inherit}
+.menu a:not(.btn)::after{content:"";position:absolute;left:0;right:100%;bottom:2px;height:2px;background:var(--blue);transition:right .3s}
+.menu a:hover::after,.menu a[aria-current]::after{right:0!important}.menu .btn{margin:0;min-height:44px}}
+
+.view[hidden]{display:none}.view{animation:page .55s ease both}@keyframes page{from{opacity:0}}
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}.js .rv.in{opacity:1;transform:none}
+.line{display:block;animation:rise .9s cubic-bezier(.2,.7,.2,1) both;animation-delay:var(--d,0s)}@keyframes rise{from{opacity:0;transform:translateY(40px)}}
+.float{animation:float 7s ease-in-out infinite alternate}@keyframes float{to{transform:translateY(-16px)}}
+
+/* HOME */
+.hero{min-height:100svh;padding-top:130px;padding-bottom:4rem;display:flex;align-items:center;overflow:hidden;position:relative;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#ffffff0a 1px,transparent 1px) 0 0/100% 90px,linear-gradient(90deg,#ffffff0a 1px,transparent 1px) 0 0/90px 100%;mask-image:linear-gradient(#000,transparent)}
+.hero h1{font-size:clamp(2.4rem,5.6vw,5.8rem);margin:1.5rem 0}.hero h1 .serif{color:#9db2ff}
+@media(min-width:1000px){.hero .grid{grid-template-columns:1.25fr 1fr;align-items:center}}
+.cred{display:flex;gap:.8rem;align-items:center;margin-top:2.5rem;color:var(--slate)}.cred i{width:8px;height:8px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 6px #4169ff33;flex:none}
+.orb{position:relative;aspect-ratio:1;width:100%;max-width:580px;margin:auto;--x:0px;--y:0px}
+.orb>svg{width:100%;height:100%;transform:translate(var(--x),var(--y));transition:transform .4s}
+.glass{position:absolute;padding:.9rem 1.1rem;background:#ffffff12;border:1px solid #ffffff2e;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.glass b{display:block;font-size:1.4rem}.g1{top:12%;left:0}.g2{bottom:16%;right:0;animation-delay:-3s}.g3{bottom:0;left:12%;animation-delay:-5s}
+.strip{border-block:1px solid #ffffff1a;background:var(--black);color:#fff}
+.strip .grid{gap:0;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+.strip .grid>div{padding:1.6rem 0;border-bottom:1px solid #ffffff12}.strip p{color:var(--slate);font-size:.9rem;margin-top:.6rem}
+.logos{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.7rem}.logos span{border:1px dashed #ffffff40;padding:.25rem .6rem;font:.65rem var(--mono);color:var(--slate)}
+.giant{font-size:clamp(9rem,28vw,24rem);line-height:.8;font-weight:700;letter-spacing:-.08em;color:transparent;-webkit-text-stroke:1.5px var(--blue)}
+@media(min-width:900px){.intro{grid-template-columns:1fr 1.2fr}}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:2rem}.tags li{border-top:1px solid var(--blue);padding:.5rem 1.2rem .5rem 0}
+.bento{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:1px;background:#cfd5e2;border:1px solid #cfd5e2}
+.tile{background:#fff;padding:1.6rem;min-height:250px;display:flex;flex-direction:column;justify-content:space-between;gap:1.5rem;position:relative;transition:transform .3s,box-shadow .3s}
+.tile:hover,.tile:focus-visible{transform:translateY(-6px);box-shadow:0 22px 50px #080d1a30;z-index:2}
+.tile svg{width:44px;height:44px;fill:none;stroke:currentColor;stroke-width:1.5}
+.tile p{font-size:.9rem;opacity:.75;margin-top:.5rem}.tile em{font:normal .72rem var(--mono);text-transform:uppercase}
+@media(hover:hover) and (min-width:700px){.tile em{opacity:0;transform:translateY(8px);transition:.3s}.tile:hover em,.tile:focus-visible em{opacity:1;transform:none}}
+.t0{background:linear-gradient(145deg,var(--navy) 30%,#273f9e);color:#fff}.t1{background:var(--soft)}.t3{background:var(--violet);color:#fff;background:#5d3fd3}.t4{background:var(--black);color:#fff}.t6{background:#2f52d9;color:#fff}.t7{background:var(--cloud)}
+@media(min-width:1100px){.bento{grid-template-columns:repeat(4,1fr)}.t0{grid-area:span 2/span 2}.t0 h3{font-size:3rem}.t5{grid-column:span 2}.t7{grid-column:span 2}}
+.dash{background:linear-gradient(#4169ff14 1px,transparent 1px) 0 0/100% 48px,linear-gradient(90deg,#4169ff14 1px,transparent 1px) 0 0/48px 100%,var(--black)}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));border-top:1px solid #ffffff22}
+.metric{padding:2rem 1rem 2rem 0;border-bottom:1px solid #ffffff22}.metric strong{display:block;font-size:clamp(3.4rem,6vw,5.5rem);font-weight:500;line-height:1.1;font-variant-numeric:tabular-nums}
+.badge{display:inline-block;font:.65rem var(--mono);text-transform:uppercase;letter-spacing:.1em;border:1px dashed currentColor;padding:.2rem .55rem}
+.spark{margin-top:3rem;width:100%;height:150px}.spark path{stroke-dasharray:1600}.js .spark.rv path{stroke-dashoffset:1600;transition:stroke-dashoffset 2s}.js .spark.in path{stroke-dashoffset:0}
+.case{display:grid;gap:2rem;margin-bottom:var(--sec)}.case:last-child{margin:0}.case>*{min-width:0}
+.art{position:relative;overflow:hidden;min-height:300px;background:var(--navy)}.art>svg{position:absolute;inset:0;width:100%;height:100%;transition:transform 1.2s}.art:hover>svg{transform:scale(1.05)}
+.art .badge{position:absolute;left:1rem;bottom:1rem;color:#fff;background:#080d1acc}
+.js .art.rv{clip-path:inset(0 0 100% 0);transition:clip-path 1.1s,opacity .8s,transform .8s}.js .art.rv.in{clip-path:inset(0)}
+.case dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:1.2rem;margin:1.5rem 0}.case dt{font:.68rem var(--mono);text-transform:uppercase;color:var(--blue)}.case dd{font-size:.93rem}
+@media(min-width:900px){.case{grid-template-columns:1.3fr 1fr;align-items:center}.case:nth-child(2){grid-template-columns:1fr 1.3fr}.case:nth-child(2) .art{order:2;min-height:620px}.case:nth-child(3){grid-template-columns:1fr}.case:nth-child(3) .art{min-height:440px}.case:nth-child(3) dl{grid-template-columns:repeat(5,1fr)}.art{min-height:460px}}
+.steps{display:grid;gap:0;counter-reset:s}.steps li{border-left:1px solid var(--blue);padding:0 0 2.5rem 1.8rem;position:relative}
+.steps li::before{content:"";position:absolute;left:-6px;top:0;width:11px;height:11px;background:var(--blue)}.steps b{display:block;font:400 3.5rem/1 var(--serif);margin-bottom:1rem}.steps p{color:var(--ink);margin-top:.6rem}
+@media(min-width:900px){.steps{grid-template-columns:repeat(4,1fr)}.steps li{border-left:0;border-top:1px solid var(--blue);padding:2.5rem 2rem 0 0}.steps li::before{left:0;top:-6px}}
+.quote blockquote{font:italic 400 clamp(1.6rem,3.6vw,3.2rem)/1.3 var(--serif);max-width:25em;min-height:5.2em}
+.who{display:flex;gap:1rem;align-items:center;margin-top:2rem}.avatar{width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--violet));flex:none}
+.arrows{display:flex;gap:.5rem;margin-top:2rem;align-items:center}.arrows button{width:52px;height:52px;border:1px solid var(--navy)}.arrows button:hover{background:var(--navy);color:#fff}
+.cta{text-align:center;overflow:hidden;isolation:isolate}.cta::before{content:"";position:absolute;width:110vw;aspect-ratio:2;left:-5vw;bottom:-35vw;z-index:-1;background:radial-gradient(closest-side,#4169ff99,#7957ff33 55%,transparent)}
+.cta h2{font-size:clamp(2.6rem,8vw,7.5rem);max-width:12em;margin:1.5rem auto}.cta .btns{justify-content:center}
+.certs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:1rem;margin-top:3rem}
+.cert{background:#fff;color:var(--navy);padding:1.4rem;display:flex;flex-direction:column;gap:.8rem;border-top:3px solid var(--blue);transition:transform .3s}.cert:hover{transform:translateY(-5px)}
+.cert h3{font-size:1.05rem;letter-spacing:0}.cert dl{font-size:.8rem;color:var(--ink)}.cert dl div{display:flex;justify-content:space-between;gap:.8rem;border-top:1px solid #e4e8f0;padding:.35rem 0}.cert dd{text-align:right}
+
+/* SERVICES */
+.shero{padding-top:150px;background:linear-gradient(#dfe3ec 1px,transparent 1px) 0 0/100% 64px,var(--cloud)}
+.shero h1{text-transform:uppercase;font-weight:700;font-size:clamp(2.2rem,8vw,7.8rem);letter-spacing:-.055em}.shero h1 span{color:var(--blue)}
+.index{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:.5rem;margin-top:3rem}
+.index a{background:#fff;padding:1rem;display:flex;gap:1rem;border:1px solid #dfe3ec;font-weight:600;font-size:.9rem}.index a:hover{border-color:var(--blue)}.index b{color:var(--blue);font-family:var(--mono)}
+.catnav{position:sticky;top:78px;z-index:50;background:#fffffff2;border-block:1px solid #dfe3ec;overflow-x:auto;display:flex;scrollbar-width:thin}
+.catnav a{white-space:nowrap;padding:1rem 1.2rem;font:.75rem var(--mono);text-transform:uppercase;border-bottom:3px solid transparent}.catnav a[aria-current]{border-color:var(--blue);color:#2546c7}
+.svc{scroll-margin-top:130px}.svc .num{display:block;margin-bottom:1rem}
+.two>*{min-width:0}@media(min-width:950px){.two{grid-template-columns:1fr 1fr;align-items:start}.two.flip>:first-child{order:2}}
+.list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));margin-top:2rem;column-gap:1.5rem}.list li{padding:.75rem 0;border-top:1px solid #8992a555;display:flex;justify-content:space-between;gap:.5rem}.list li::after{content:"+";color:var(--blue)}
+.panel{border:1px solid #ffffff24;background:#ffffff08;padding:1.5rem}
+.row{display:flex;justify-content:space-between;gap:1rem;align-items:center;flex-wrap:wrap}
+.bars{display:flex;align-items:flex-end;gap:6px;height:180px;margin:1.5rem 0}.bars i{flex:1;height:var(--h);background:linear-gradient(var(--blue),#4169ff22)}
+.book{background:#f6f1e7;color:#251f18}.book h2{font:400 clamp(2.4rem,6vw,5.5rem)/1 var(--serif)}.book .list{font-family:var(--serif);font-size:1.15rem}
+.shelf{overflow:hidden;padding-inline:1rem;display:flex;justify-content:center;align-items:flex-end;perspective:900px;min-height:420px}
+.cover{width:min(38%,230px);min-width:0;overflow-wrap:break-word;aspect-ratio:2/3;padding:1.4rem;color:#fff;display:flex;flex-direction:column;justify-content:space-between;font:italic 1.5rem/1.15 var(--serif);box-shadow:18px 24px 40px #251f1844;border-left:8px solid #00000033;margin-left:-2rem;transform:rotateY(-18deg);transition:transform .5s}.cover:hover{transform:rotateY(0) translateY(-14px)}.cover small{font:.65rem var(--mono)}
+.social{background:linear-gradient(125deg,#32196f,#5b35d5 55%,#2a50d8);color:#fff}.social h2{font-size:clamp(2.8rem,8vw,7rem);text-transform:uppercase;font-weight:800}
+.phones{display:flex;justify-content:center;gap:clamp(.5rem,2vw,1.2rem);padding-block:2rem}.phone{flex:1;min-width:0;overflow-wrap:anywhere;font-size:clamp(.72rem,3vw,1rem);max-width:180px;aspect-ratio:9/17;border:5px solid var(--black);border-radius:24px;padding:.9rem;display:flex;flex-direction:column;justify-content:flex-end;font-weight:700;line-height:1.15;background:linear-gradient(#ff8a65,#7957ff)}.phone:nth-child(2){transform:translateY(-2rem);background:linear-gradient(160deg,#52e0c4,#243b9f)}.phone:nth-child(3){background:linear-gradient(#f7b6ff,#4169ff)}
+.perf{font-family:var(--mono)}.perf h2{font-family:var(--sans)}.perf .list{grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));font-size:.85rem}
+.funnel div{margin:.45rem auto;padding:.9rem;text-align:center;background:#4169ff33;border:1px solid var(--blue);width:var(--w);min-width:150px}
+.seo ol{margin-top:3rem}.seo ol li{border-top:1px solid var(--navy);padding:1rem 0;font-size:clamp(1.5rem,4.2vw,3.8rem);letter-spacing:-.04em;line-height:1.2;transition:padding .3s,color .3s}.seo ol li:hover{padding-left:1.5rem;color:var(--blue)}
+.mosaic{display:grid;grid-template-columns:repeat(2,1fr);grid-auto-rows:minmax(135px,auto);grid-auto-flow:dense;gap:.6rem;margin-top:3rem}.mosaic li{padding:1rem;display:flex;align-items:flex-end;font-weight:700;font-size:clamp(.95rem,2vw,1.5rem);line-height:1.15;color:#fff;background:#202638}.mosaic li:nth-child(3n+1){background:#2f52d9}.mosaic li:nth-child(4n+2){background:var(--soft);color:var(--navy)}.mosaic li:nth-child(5n+3){background:#5d3fd3}
+@media(min-width:800px){.mosaic{grid-template-columns:repeat(4,1fr)}.mosaic li:nth-child(1),.mosaic li:nth-child(6){grid-area:span 2/span 2}}
+.commerce{background:radial-gradient(circle at 80% 20%,#25428f,var(--navy) 55%);color:#fff}.hex{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:1rem;margin-top:3rem}.hex li{padding:2.5rem 1.5rem 1.5rem;border:1px solid #8fa8ff66;clip-path:polygon(24px 0,100% 0,100% calc(100% - 24px),calc(100% - 24px) 100%,0 100%,0 24px);background:#ffffff0d}.hex li:hover{background:#4169ff55}
+.inbox{background:#fff;border:1px solid #d8deea;border-radius:10px;overflow:hidden;box-shadow:0 30px 60px #080d1a14}.tabs{display:flex;flex-wrap:wrap;border-bottom:1px solid #d8deea}.tabs button{padding:.9rem 1.1rem;font-size:.85rem;min-height:48px}.tabs [aria-selected=true]{box-shadow:inset 0 -3px var(--blue);font-weight:700}.flow{padding:1.5rem;min-height:260px}.flow li{border:1px solid #d8deea;padding:.8rem 1rem;margin-bottom:1.4rem;position:relative}.flow li:not(:last-child)::after{content:"↓";position:absolute;left:1rem;bottom:-1.45rem;color:var(--blue)}
+.infl{background:#e9e2dd}.infl h2{font-family:var(--serif);font-weight:400}.infl .art{min-height:520px;border-radius:300px 300px 0 0}
+.consult{border-top:12px solid var(--navy)}.consult table{width:100%;border-collapse:collapse;margin-top:3rem}.consult td{border-bottom:1px solid #cbd1de;padding:1.1rem .5rem;vertical-align:top}.consult td:first-child{font:.8rem var(--mono);width:3.5rem;color:var(--blue)}.consult td:last-child{color:var(--ink);text-align:right}@media(max-width:480px){.consult td:last-child{display:none}.consult td{overflow-wrap:anywhere}}
+.eco{display:grid;gap:2rem}.eco>*{min-width:0}@media(min-width:950px){.eco{grid-template-columns:1.2fr 1fr;align-items:center}}
+.map{position:relative;aspect-ratio:1;width:100%;max-width:600px;margin:auto}.map svg{position:absolute;inset:0;width:100%;height:100%}.map button,.core{position:absolute;transform:translate(-50%,-50%);width:23%;aspect-ratio:1;border-radius:50%;background:var(--black);border:1px solid #8fa8ff;color:#fff;font-size:clamp(.62rem,1.5vw,.85rem);display:grid;place-content:center;text-align:center;left:var(--x);top:var(--y)}.map button[aria-pressed=true]{background:var(--blue)}.core{--x:50%;--y:50%;width:27%;background:#5d3fd3;font-weight:700}
+
+/* ABOUT */
+.ahero{min-height:100svh;display:flex;align-items:flex-end;position:relative;isolation:isolate;overflow:hidden;background:#111;color:#fff;padding-block:8rem 4rem}.ahero>svg{position:absolute;inset:0;width:100%;height:100%;z-index:-2}.ahero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#0001,#000d)}
+.about h1,.about h2{font-family:var(--serif);font-weight:400}.about h1{max-width:12em}.mono-img{filter:grayscale(1)}
+.drop::first-letter{float:left;font:400 5rem/.85 var(--serif);padding:.3rem .7rem 0 0}
+.cols{columns:2 280px;column-gap:3rem;margin-top:2rem;color:#444}
+.time{margin-top:3rem}.time li{display:grid;gap:.5rem;border-top:1px solid #9998;padding:1.5rem 0}@media(min-width:700px){.time li{grid-template-columns:1fr 2fr 2fr}}
+.split{display:grid}@media(min-width:850px){.split{grid-template-columns:1fr 1fr}}.split>div{padding:var(--sec) var(--gut);min-width:0}.split p{margin-top:1.5rem;max-width:30em}
+.values{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));border-top:1px solid #111;margin-top:3rem}.values li{padding:2rem 1.5rem 2rem 0;border-bottom:1px solid #1113}.values h3{font:italic 400 2.1rem var(--serif);margin:.7rem 0}
+.phil{background:#101010;color:#fff;overflow:hidden;isolation:isolate;text-align:center}.phil::before{content:"";position:absolute;inset:-50%;z-index:-1;background:repeating-radial-gradient(circle,#ffffff0b 0 1px,transparent 1px 70px);animation:breathe 14s ease-in-out infinite alternate}@keyframes breathe{to{transform:scale(1.15)}}
+.phil blockquote{font:italic 400 clamp(2rem,5vw,4.6rem)/1.2 var(--serif);max-width:17em;margin:2rem auto}
+.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:2.5rem;margin-top:3rem}.team article:nth-child(2){margin-top:clamp(0rem,6vw,5rem)}.team .art{min-height:0;aspect-ratio:4/5;margin-bottom:1.2rem}.team p{color:#555;margin:.5rem 0}
+.miles{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:3rem;padding-bottom:1rem}.miles li{flex:0 0 min(80%,300px);scroll-snap-align:start;border-top:1px solid #111;padding:2rem 2rem 1rem 0}.miles b{display:block;font:400 3rem var(--serif)}
+
+/* CONTACT */
+.contact{background:var(--navy);color:#fff}.chero{padding-top:140px;background:radial-gradient(circle at 85% 25%,#7957ff40,transparent 45%),radial-gradient(circle at 0 90%,#4169ff30,transparent 40%)}
+@media(min-width:1000px){.chero .grid{grid-template-columns:1fr 1.15fr}}.chero h1{font:400 clamp(2.5rem,5vw,5rem)/1.08 var(--serif);margin:1.5rem 0}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:1.5rem;margin-top:3rem}.info div{border-top:1px solid #ffffff2b;padding-top:.8rem;overflow-wrap:anywhere}.info dt{font:.68rem var(--mono);text-transform:uppercase;color:var(--slate)}
+.socials{display:flex;flex-wrap:wrap;gap:1.2rem;margin-top:1.5rem}.socials button{min-height:44px;color:inherit;border-bottom:1px solid #ffffff55}
+form{background:#ffffff0a;border:1px solid #ffffff24;padding:clamp(1.2rem,4vw,3rem);display:grid;gap:1.3rem;align-content:start;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+.field{min-width:0}.field.full,.full{grid-column:1/-1}.field label{display:block;font-size:.82rem;margin-bottom:.3rem}
+.field input,.field select,.field textarea{width:100%;background:transparent;border:0;border-bottom:1px solid #ffffff55;padding:.7rem 0;min-height:48px;border-radius:0}.field select option{color:#000}.field textarea{resize:vertical}
+.field :focus{border-color:#8fa8ff}.field [aria-invalid=true]{border-color:#ff8f9c}.err{color:#ffabb5;font-size:.8rem;min-height:1.2em}
+#status:empty{display:none}#status{border:1px solid #8fa8ff;padding:1rem}.btn:disabled{opacity:.6;cursor:wait}
+.faq{border-top:1px solid #ffffff2b}.faq details{border-bottom:1px solid #ffffff2b}.faq summary{cursor:pointer;padding:1.5rem 0;display:flex;justify-content:space-between;gap:1rem;font-size:clamp(1.05rem,2vw,1.5rem);list-style:none}.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";color:#8fa8ff}.faq [open] summary::after{content:"−"}.faq details p{padding-bottom:1.5rem;color:#c4cada;max-width:45em;animation:rise .4s}
+
+footer{background:var(--black);color:#fff;padding-block:5rem 2rem;border-top:1px solid #ffffff1a}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:2.5rem;margin-block:3rem}footer li,footer p{color:#aab2c5;font-size:.9rem}footer li a,footer li button{display:inline-block;padding:.35rem 0;color:inherit;text-align:left}footer a:hover{color:#fff}footer h4{margin-bottom:1rem}
+.legal{border-top:1px solid #ffffff1f;padding-top:1.5rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
+dialog{margin:auto;width:min(92vw,640px);max-height:85vh;padding:2rem;border:0;color:var(--navy)}dialog::backdrop{background:#080d1acc}dialog h2{font-size:1.8rem;margin-bottom:1rem}dialog p{margin-bottom:1rem}
+.cursor{position:fixed;left:0;top:0;width:28px;height:28px;margin:-14px;border:1px solid var(--blue);border-radius:50%;pointer-events:none;z-index:300;opacity:0;transition:transform .12s ease-out}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.js .rv,.js .art.rv{opacity:1;transform:none;clip-path:none}.js .spark.rv path{stroke-dashoffset:0}.cursor{display:none}}
+</style>
 </head>
-<body>
-
-    <!-- Preloader -->
-    <div id="preloader">
-        <div class="loader"></div>
-    </div>
-
-    <!-- Header -->
-    <header class="header" id="header">
-        <div class="container nav-container">
-            <a href="#home" class="logo" data-nav>
-                <div class="logo-icon"></div>
-                Nexus Growth
-            </a>
-            
-            <nav>
-                <ul class="nav-menu" id="navMenu">
-                    <li><a href="#home" class="nav-link active" data-nav>Home</a></li>
-                    <li><a href="#services" class="nav-link" data-nav>Services</a></li>
-                    <li><a href="#about" class="nav-link" data-nav>About Us</a></li>
-                    <li><a href="#contact" class="nav-link" data-nav>Contact</a></li>
-                    <li><a href="#contact" class="btn btn-primary" data-nav>Get a Quote</a></li>
-                </ul>
-            </nav>
-
-            <div class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-        </div>
-    </header>
-
-    <main>
-        <!-- PAGE 1: HOME -->
-        <section id="home" class="page active">
-            <!-- Hero -->
-            <div class="hero">
-                <div class="hero-bg"></div>
-                <div class="hero-grid"></div>
-                <div class="container">
-                    <div class="hero-content reveal">
-                        <h1>We Turn Ambitious Brands Into <span class="text-gradient">Market Leaders.</span></h1>
-                        <p>A next-generation marketing studio combining strategy, creativity, technology and performance marketing to accelerate business growth across the world's most powerful digital platforms.</p>
-                        <div class="flex">
-                            <a href="#contact" class="btn btn-primary" data-nav>Start Your Growth Journey</a>
-                            <a href="#services" class="btn btn-secondary" data-nav>Explore Our Services</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="hero-visual"></div>
-            </div>
-
-            <!-- Trust Section -->
-            <div class="trust-section">
-                <div class="container">
-                    <p style="text-align: center; margin-bottom: 1.5rem; font-size: 0.875rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--color-gray);">Trusted by industry pioneers</p>
-                    <div class="trust-logos reveal">
-                        <span class="trust-logo">TECHCORP</span>
-                        <span class="trust-logo">INNOVATE</span>
-                        <span class="trust-logo">GLOBALIX</span>
-                        <span class="trust-logo">NEXUS</span>
-                        <span class="trust-logo">VENTURE</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Intro / UVP -->
-            <section class="section">
-                <div class="container">
-                    <div class="grid grid-2" style="align-items: center;">
-                        <div class="reveal">
-                            <h2 style="margin-bottom: 1.5rem;">Strategy Meets <span class="text-gradient">Execution</span></h2>
-                            <p style="margin-bottom: 1.5rem;">We don't just run campaigns; we engineer growth ecosystems. Our proprietary methodology combines data science with creative excellence to deliver measurable, scalable results for enterprise brands and ambitious startups alike.</p>
-                            <ul style="display: grid; gap: 1rem; margin-bottom: 2rem;">
-                                <li class="flex" style="align-items: center; gap: 0.75rem;">
-                                    <span style="color: var(--color-blue);">✓</span> Data-driven decision making
-                                </li>
-                                <li class="flex" style="align-items: center; gap: 0.75rem;">
-                                    <span style="color: var(--color-blue);">✓</span> Cross-channel integration
-                                </li>
-                                <li class="flex" style="align-items: center; gap: 0.75rem;">
-                                    <span style="color: var(--color-blue);">✓</span> Transparent ROI reporting
-                                </li>
-                            </ul>
-                            <a href="#about" class="btn btn-primary" data-nav>Discover Our Methodology</a>
-                        </div>
-                        <div class="reveal" style="background: linear-gradient(135deg, var(--color-soft), #e2e8f0); border-radius: var(--radius-lg); height: 400px; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden;">
-                            <div style="position: absolute; inset: 0; background: linear-gradient(135deg, rgba(65, 105, 255, 0.1), rgba(121, 87, 255, 0.1));"></div>
-                            <div style="font-size: 4rem; font-weight: 700; color: var(--color-navy); opacity: 0.1;">GROWTH</div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- Metrics -->
-            <section class="section section-dark">
-                <div class="container">
-                    <div class="grid grid-4" id="metricsContainer">
-                        <div class="metric-card reveal">
-                            <div class="metric-number" data-target="500">0</div>
-                            <p>Global Clients</p>
-                        </div>
-                        <div class="metric-card reveal">
-                            <div class="metric-number" data-target="2.5">0</div>
-                            <p>Billion Revenue Generated</p>
-                        </div>
-                        <div class="metric-card reveal">
-                            <div class="metric-number" data-target="340">0</div>
-                            <p>% Average ROI Increase</p>
-                        </div>
-                        <div class="metric-card reveal">
-                            <div class="metric-number" data-target="15">0</div>
-                            <p>Years of Excellence</p>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- Services Overview -->
-            <section class="section">
-                <div class="container">
-                    <div style="text-align: center; max-width: 600px; margin: 0 auto var(--spacing-md);">
-                        <h2 class="reveal">Comprehensive Growth <span class="text-gradient">Solutions</span></h2>
-                        <p class="reveal">End-to-end marketing capabilities designed to scale your business across every touchpoint.</p>
-                    </div>
-                    <div class="grid grid-3">
-                        <div class="service-card reveal">
-                            <div class="service-icon">🛒</div>
-                            <h4>E-commerce & Marketplace</h4>
-                            <p style="margin: 1rem 0;">Dominate Amazon, Walmart, and Shopify with optimized listings, PPC management, and conversion rate optimization.</p>
-                            <a href="#services" class="btn btn-secondary btn-sm" data-nav>Learn More</a>
-                        </div>
-                        <div class="service-card reveal">
-                            <div class="service-icon">📱</div>
-                            <h4>Social Media Marketing</h4>
-                            <p style="margin: 1rem 0;">Build engaged communities and drive conversions across Instagram, TikTok, LinkedIn, and YouTube.</p>
-                            <a href="#services" class="btn btn-secondary btn-sm" data-nav>Learn More</a>
-                        </div>
-                        <div class="service-card reveal">
-                            <div class="service-icon">🎯</div>
-                            <h4>Paid Advertising</h4>
-                            <p style="margin: 1rem 0;">High-ROI campaigns across Google Ads, Meta, and programmatic networks with advanced retargeting.</p>
-                            <a href="#services" class="btn btn-secondary btn-sm" data-nav>Learn More</a>
-                        </div>
-                        <div class="service-card reveal">
-                            <div class="service-icon">📚</div>
-                            <h4>Book & Author Marketing</h4>
-                            <p style="margin: 1rem 0;">Specialized KDP marketing, launch campaigns, and reader acquisition strategies for publishing success.</p>
-                            <a href="#services" class="btn btn-secondary btn-sm" data-nav>Learn More</a>
-                        </div>
-                        <div class="service-card reveal">
-                            <div class="service-icon">🎨</div>
-                            <h4>Branding & Creative</h4>
-                            <p style="margin: 1rem 0;">Award-winning brand identity, motion graphics, and content production that captures attention.</p>
-                            <a href="#services" class="btn btn-secondary btn-sm" data-nav>Learn More</a>
-                        </div>
-                        <div class="service-card reveal">
-                            <div class="service-icon">🔍</div>
-                            <h4>SEO & Content</h4>
-                            <p style="margin: 1rem 0;">Technical and on-page SEO, strategic content marketing, and marketing automation systems.</p>
-                            <a href="#services" class="btn btn-secondary btn-sm" data-nav>Learn More</a>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- Case Studies -->
-            <section class="section section-dark">
-                <div class="container">
-                    <h2 class="reveal" style="text-align: center; margin-bottom: var(--spacing-md);">Featured <span class="text-gradient">Case Studies</span></h2>
-                    <div class="grid grid-2">
-                        <div class="case-study-card reveal">
-                            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="E-commerce Growth Dashboard" loading="lazy">
-                            <div class="case-study-overlay">
-                                <h4>TechRetail Global</h4>
-                                <p style="color: var(--color-gray); margin: 0.5rem 0;">340% increase in Amazon marketplace revenue within 6 months through optimized PPC and listing strategy.</p>
-                                <span style="color: var(--color-blue); font-weight: 600;">View Case Study →</span>
-                            </div>
-                        </div>
-                        <div class="case-study-card reveal">
-                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80" alt="Analytics and Growth Chart" loading="lazy">
-                            <div class="case-study-overlay">
-                                <h4>FinScale Solutions</h4>
-                                <p style="color: var(--color-gray); margin: 0.5rem 0;">Reduced customer acquisition cost by 45% while scaling lead generation through integrated Meta and Google Ads.</p>
-                                <span style="color: var(--color-blue); font-weight: 600;">View Case Study →</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- Process -->
-            <section class="section">
-                <div class="container">
-                    <div class="grid grid-2" style="align-items: center;">
-                        <div class="reveal">
-                            <h2 style="margin-bottom: 1.5rem;">Our Proven <span class="text-gradient">Methodology</span></h2>
-                            <p style="margin-bottom: 2rem;">A systematic approach to scaling your brand, from initial audit to sustained market dominance.</p>
-                            <div class="process-step" data-step="1">
-                                <h4>Discovery & Audit</h4>
-                                <p style="font-size: 0.95rem;">Deep dive into your current metrics, competitive landscape, and growth opportunities.</p>
-                            </div>
-                            <div class="process-step" data-step="2">
-                                <h4>Strategic Architecture</h4>
-                                <p style="font-size: 0.95rem;">Custom growth roadmap with clear KPIs, channel selection, and resource allocation.</p>
-                            </div>
-                            <div class="process-step" data-step="3">
-                                <h4>Execution & Optimization</h4>
-                                <p style="font-size: 0.95rem;">Agile campaign deployment with continuous A/B testing and real-time bid management.</p>
-                            </div>
-                            <div class="process-step" data-step="4">
-                                <h4>Scale & Dominate</h4>
-                                <p style="font-size: 0.95rem;">Expand winning strategies across new markets and channels for compounding returns.</p>
-                            </div>
-                        </div>
-                        <div class="reveal" style="background: var(--color-navy); border-radius: var(--radius-lg); padding: var(--spacing-md); color: var(--color-white);">
-                            <h3 style="margin-bottom: 1rem;">Ready to scale?</h3>
-                            <p style="color: var(--color-gray); margin-bottom: 2rem;">Join the ranks of market leaders who trust Nexus Growth to drive their digital expansion.</p>
-                            <a href="#contact" class="btn btn-primary" data-nav>Schedule a Consultation</a>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- Testimonials -->
-            <section class="section" style="background: var(--color-soft);">
-                <div class="container">
-                    <h2 class="reveal" style="text-align: center; margin-bottom: var(--spacing-md);">Client <span class="text-gradient">Success Stories</span></h2>
-                    <div class="grid grid-3">
-                        <div class="testimonial-card reveal">
-                            <p style="margin-bottom: 1.5rem; font-style: italic;">"Nexus transformed our Amazon presence completely. Their strategic approach to PPC and listing optimization resulted in a 280% revenue increase in just two quarters."</p>
-                            <div class="flex" style="align-items: center; gap: 1rem;">
-                                <div style="width: 48px; height: 48px; background: var(--color-navy); border-radius: 50%;"></div>
-                                <div>
-                                    <h4 style="font-size: 1rem; margin-bottom: 0.25rem;">Sarah Chen</h4>
-                                    <p style="font-size: 0.875rem; margin: 0;">CEO, TechRetail Global</p>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="testimonial-card reveal">
-                            <p style="margin-bottom: 1.5rem; font-style: italic;">"The level of strategic thinking and execution is unmatched. They don't just act as an agency; they are true growth partners invested in our success."</p>
-                            <div class="flex" style="align-items: center; gap: 1rem;">
-                                <div style="width: 48px; height: 48px; background: var(--color-navy); border-radius: 50%;"></div>
-                                <div>
-                                    <h4 style="font-size: 1rem; margin-bottom: 0.25rem;">Marcus Johnson</h4>
-                                    <p style="font-size: 0.875rem; margin: 0;">CMO, FinScale Solutions</p>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="testimonial-card reveal">
-                            <p style="margin-bottom: 1.5rem; font-style: italic;">"Our book launch campaign exceeded all expectations. Their understanding of the publishing ecosystem and reader acquisition is truly specialized."</p>
-                            <div class="flex" style="align-items: center; gap: 1rem;">
-                                <div style="width: 48px; height: 48px; background: var(--color-navy); border-radius: 50%;"></div>
-                                <div>
-                                    <h4 style="font-size: 1rem; margin-bottom: 0.25rem;">Elena Rodriguez</h4>
-                                    <p style="font-size: 0.875rem; margin: 0;">Bestselling Author</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- Final CTA -->
-            <section class="section section-dark" style="text-align: center;">
-                <div class="container">
-                    <h2 class="reveal" style="margin-bottom: 1.5rem;">Ready to Dominate Your Market?</h2>
-                    <p class="reveal" style="margin: 0 auto 2rem; max-width: 600px;">Let's discuss how our strategic marketing solutions can accelerate your business growth and deliver measurable ROI.</p>
-                    <a href="#contact" class="btn btn-primary reveal" data-nav>Get Your Custom Growth Plan</a>
-                </div>
-            </section>
-
-            <!-- =========================================
-                 CERTIFICATIONS, ACCREDITATIONS & LICENSES
-                 ========================================= -->
-            <section class="section certifications-section">
-                <div class="container">
-                    <div class="cert-header reveal">
-                        <h2>Certified Expertise. Trusted Standards. <span class="text-gradient">Proven Commitment.</span></h2>
-                        <p style="margin: 1.5rem auto 0;">Our commitment to professional excellence, industry standards, continuous learning and responsible business practices is reflected in our professional certifications, platform credentials and business registrations.</p>
-                    </div>
-
-                    <div class="cert-grid">
-                        <!-- Google Ads -->
-                        <div class="cert-card reveal">
-                            <span class="cert-placeholder-badge">Template Placeholder</span>
-                            <div class="cert-icon">G</div>
-                            <h4 class="cert-title">Google Ads Certified</h4>
-                            <p class="cert-issuer">Issued by Google</p>
-                            <div class="cert-meta">
-                                <div class="cert-status">
-                                    <span class="cert-status-dot"></span>
-                                    <span>Pending Verification</span>
-                                </div>
-                                <a href="#" class="cert-link">View Credential →</a>
-                            </div>
-                        </div>
-
-                        <!-- Google Analytics -->
-                        <div class="cert-card reveal">
-                            <span class="cert-placeholder-badge">Template Placeholder</span>
-                            <div class="cert-icon">GA</div>
-                            <h4 class="cert-title">Google Analytics Certified</h4>
-                            <p class="cert-issuer">Issued by Google</p>
-                            <div class="cert-meta">
-                                <div class="cert-status">
-                                    <span class="cert-status-dot"></span>
-                                    <span>Pending Verification</span>
-                                </div>
-                                <a href="#" class="cert-link">View Credential →</a>
-                            </div>
-                        </div>
-
-                        <!-- Meta -->
-                        <div class="cert-card reveal">
-                            <span class="cert-placeholder-badge">Template Placeholder</span>
-                            <div class="cert-icon">M</div>
-                            <h4 class="cert-title">Meta Certified Digital Marketing</h4>
-                            <p class="cert-issuer">Issued by Meta</p>
-                            <div class="cert-meta">
-                                <div class="cert-status">
-                                    <span class="cert-status-dot"></span>
-                                    <span>Pending Verification</span>
-                                </div>
-                                <a href="#" class="cert-link">View Credential →</a>
-                            </div>
-                        </div>
-
-                        <!-- Amazon -->
-                        <div class="cert-card reveal">
-                            <span class="cert-placeholder-badge">Template Placeholder</span>
-                            <div class="cert-icon">A</div>
-                            <h4 class="cert-title">Amazon Ads Partner</h4>
-                            <p class="cert-issuer">Issued by Amazon Advertising</p>
-                            <div class="cert-meta">
-                                <div class="cert-status">
-                                    <span class="cert-status-dot"></span>
-                                    <span>Pending Verification</span>
-                                </div>
-                                <a href="#" class="cert-link">View Credential →</a>
-                            </div>
-                        </div>
-
-                        <!-- HubSpot -->
-                        <div class="cert-card reveal">
-                            <span class="cert-placeholder-badge">Template Placeholder</span>
-                            <div class="cert-icon">H</div>
-                            <h4 class="cert-title">HubSpot Academy Certified</h4>
-                            <p class="cert-issuer">Issued by HubSpot</p>
-                            <div class="cert-meta">
-                                <div class="cert-status">
-                                    <span class="cert-status-dot"></span>
-                                    <span>Pending Verification</span>
-                                </div>
-                                <a href="#" class="cert-link">View Credential →</a>
-                            </div>
-                        </div>
-
-                        <!-- TikTok -->
-                        <div class="cert-card reveal">
-                            <span class="cert-placeholder-badge">Template Placeholder</span>
-                            <div class="cert-icon">T</div>
-                            <h4 class="cert-title">TikTok Academy Certified</h4>
-                            <p class="cert-issuer">Issued by TikTok</p>
-                            <div class="cert-meta">
-                                <div class="cert-status">
-                                    <span class="cert-status-dot"></span>
-                                    <span>Pending Verification</span>
-                                </div>
-                                <a href="#" class="cert-link">View Credential →</a>
-                            </div>
-                        </div>
-
-                        <!-- LinkedIn -->
-                        <div class="cert-card reveal">
-                            <span class="cert-placeholder-badge">Template Placeholder</span>
-                            <div class="cert-icon">in</div>
-                            <h4 class="cert-title">LinkedIn Marketing Certified</h4>
-                            <p class="cert-issuer">Issued by LinkedIn</p>
-                            <div class="cert-meta">
-                                <div class="cert-status">
-                                    <span class="cert-status-dot"></span>
-                                    <span>Pending Verification</span>
-                                </div>
-                                <a href="#" class="cert-link">View Credential →</a>
-                            </div>
-                        </div>
-
-                        <!-- Business Registration -->
-                        <div class="cert-card reveal">
-                            <span class="cert-placeholder-badge">Template Placeholder</span>
-                            <div class="cert-icon">🏢</div>
-                            <h4 class="cert-title">Business Registration & License</h4>
-                            <p class="cert-issuer">State / Federal Registry</p>
-                            <div class="cert-meta">
-                                <div class="cert-status">
-                                    <span class="cert-status-dot"></span>
-                                    <span>Pending Verification</span>
-                                </div>
-                                <a href="#" class="cert-link">View Credential →</a>
-                            </div>
-                        </div>
-
-                        <!-- Data Protection -->
-                        <div class="cert-card reveal">
-                            <span class="cert-placeholder-badge">Template Placeholder</span>
-                            <div class="cert-icon">🔒</div>
-                            <h4 class="cert-title">Data Protection Compliance</h4>
-                            <p class="cert-issuer">GDPR / CCPA Framework</p>
-                            <div class="cert-meta">
-                                <div class="cert-status">
-                                    <span class="cert-status-dot"></span>
-                                    <span>Pending Verification</span>
-                                </div>
-                                <a href="#" class="cert-link">View Credential →</a>
-                            </div>
-                        </div>
-
-                        <!-- Industry Membership -->
-                        <div class="cert-card reveal">
-                            <span class="cert-placeholder-badge">Template Placeholder</span>
-                            <div class="cert-icon">🏆</div>
-                            <h4 class="cert-title">Professional Industry Membership</h4>
-                            <p class="cert-issuer">Marketing Association</p>
-                            <div class="cert-meta">
-                                <div class="cert-status">
-                                    <span class="cert-status-dot"></span>
-                                    <span>Pending Verification</span>
-                                </div>
-                                <a href="#" class="cert-link">View Credential →</a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="trust-statement reveal">
-                        <p>Professional Standards. <span>Transparent Partnerships.</span> Accountable Growth.</p>
-                    </div>
-                </div>
-            </section>
-        </section>
-
-        <!-- PAGE 2: SERVICES -->
-        <section id="services" class="page">
-            <div class="page-header">
-                <div class="container">
-                    <h1 class="reveal">Comprehensive Growth <span class="text-gradient">Capabilities</span></h1>
-                    <p class="reveal">End-to-end marketing solutions engineered for scale, performance, and market dominance.</p>
-                </div>
-            </div>
-
-            <section class="section">
-                <div class="container">
-                    <!-- E-commerce -->
-                    <div class="service-category reveal">
-                        <div class="flex-between" style="margin-bottom: 1rem; flex-wrap: wrap; gap: 1rem;">
-                            <h3>🛒 E-commerce & Marketplace Marketing</h3>
-                            <a href="#contact" class="btn btn-primary btn-sm" data-nav>Get Started</a>
-                        </div>
-                        <p>Dominate digital shelf space and maximize profitability across major e-commerce platforms with data-driven strategies.</p>
-                        <div class="service-list">
-                            <div class="service-item">Amazon PPC Management</div>
-                            <div class="service-item">Amazon SEO & Product Ranking</div>
-                            <div class="service-item">Amazon Listing Optimization</div>
-                            <div class="service-item">Amazon Storefront Design</div>
-                            <div class="service-item">Amazon Brand Management</div>
-                            <div class="service-item">Walmart Marketplace Marketing</div>
-                            <div class="service-item">Shopify Growth Marketing</div>
-                            <div class="service-item">E-commerce Conversion Optimization</div>
-                        </div>
-                    </div>
-
-                    <!-- Book & Author -->
-                    <div class="service-category reveal">
-                        <div class="flex-between" style="margin-bottom: 1rem; flex-wrap: wrap; gap: 1rem;">
-                            <h3>📚 Book & Author Marketing</h3>
-                            <a href="#contact" class="btn btn-primary btn-sm" data-nav>Get Started</a>
-                        </div>
-                        <p>Specialized marketing ecosystems designed to launch, position, and scale author brands and book sales.</p>
-                        <div class="service-list">
-                            <div class="service-item">Amazon KDP Marketing</div>
-                            <div class="service-item">Book Launch Campaigns</div>
-                            <div class="service-item">Kindle Book Promotion</div>
-                            <div class="service-item">Author Branding</div>
-                            <div class="service-item">Book SEO & Keyword Research</div>
-                            <div class="service-item">Goodreads Marketing</div>
-                            <div class="service-item">Book Cover Positioning Strategy</div>
-                            <div class="service-item">Reader Acquisition Campaigns</div>
-                        </div>
-                    </div>
-
-                    <!-- Social Media -->
-                    <div class="service-category reveal">
-                        <div class="flex-between" style="margin-bottom: 1rem; flex-wrap: wrap; gap: 1rem;">
-                            <h3>📱 Social Media Marketing</h3>
-                            <a href="#contact" class="btn btn-primary btn-sm" data-nav>Get Started</a>
-                        </div>
-                        <p>Build authentic communities and drive measurable conversions through strategic social media presence.</p>
-                        <div class="service-list">
-                            <div class="service-item">Instagram Marketing</div>
-                            <div class="service-item">Facebook Marketing</div>
-                            <div class="service-item">TikTok Marketing</div>
-                            <div class="service-item">LinkedIn Marketing</div>
-                            <div class="service-item">YouTube Marketing</div>
-                            <div class="service-item">Social Media Management</div>
-                            <div class="service-item">Influencer Marketing</div>
-                            <div class="service-item">Community Management</div>
-                        </div>
-                    </div>
-
-                    <!-- Paid Advertising -->
-                    <div class="service-category reveal">
-                        <div class="flex-between" style="margin-bottom: 1rem; flex-wrap: wrap; gap: 1rem;">
-                            <h3>🎯 Paid Advertising & Performance</h3>
-                            <a href="#contact" class="btn btn-primary btn-sm" data-nav>Get Started</a>
-                        </div>
-                        <p>High-ROI acquisition campaigns powered by advanced targeting, machine learning, and continuous optimization.</p>
-                        <div class="service-list">
-                            <div class="service-item">Google Ads</div>
-                            <div class="service-item">Meta Ads</div>
-                            <div class="service-item">TikTok Ads</div>
-                            <div class="service-item">YouTube Advertising</div>
-                            <div class="service-item">Retargeting Campaigns</div>
-                            <div class="service-item">Conversion Rate Optimization</div>
-                            <div class="service-item">Lead Generation</div>
-                            <div class="service-item">Marketing Analytics</div>
-                        </div>
-                    </div>
-
-                    <!-- Branding -->
-                    <div class="service-category reveal">
-                        <div class="flex-between" style="margin-bottom: 1rem; flex-wrap: wrap; gap: 1rem;">
-                            <h3>🎨 Branding & Creative Services</h3>
-                            <a href="#contact" class="btn btn-primary btn-sm" data-nav>Get Started</a>
-                        </div>
-                        <p>Craft compelling brand narratives and visual identities that resonate with your target audience and drive loyalty.</p>
-                        <div class="service-list">
-                            <div class="service-item">Brand Identity Development</div>
-                            <div class="service-item">Logo Design</div>
-                            <div class="service-item">Brand Strategy</div>
-                            <div class="service-item">Graphic Design</div>
-                            <div class="service-item">Video Editing</div>
-                            <div class="service-item">Motion Graphics</div>
-                            <div class="service-item">Creative Direction</div>
-                            <div class="service-item">Content Production</div>
-                        </div>
-                    </div>
-
-                    <!-- SEO -->
-                    <div class="service-category reveal">
-                        <div class="flex-between" style="margin-bottom: 1rem; flex-wrap: wrap; gap: 1rem;">
-                            <h3>🔍 SEO & Content Marketing</h3>
-                            <a href="#contact" class="btn btn-primary btn-sm" data-nav>Get Started</a>
-                        </div>
-                        <p>Organic growth strategies that build long-term authority, drive qualified traffic, and nurture leads.</p>
-                        <div class="service-list">
-                            <div class="service-item">Technical SEO</div>
-                            <div class="service-item">On-page SEO</div>
-                            <div class="service-item">Off-page SEO</div>
-                            <div class="service-item">Content Strategy</div>
-                            <div class="service-item">Blog Management</div>
-                            <div class="service-item">Copywriting</div>
-                            <div class="service-item">Email Marketing</div>
-                            <div class="service-item">Marketing Automation</div>
-                        </div>
-                    </div>
-
-                    <!-- Ecosystem -->
-                    <div class="ecosystem-section reveal">
-                        <h3 style="margin-bottom: 1rem;">The Nexus Growth Ecosystem</h3>
-                        <p style="color: var(--color-gray); max-width: 700px; margin: 0 auto 2rem;">Our services are not siloed. They integrate seamlessly into a unified growth engine, ensuring that every touchpoint reinforces your brand message and drives compounding returns on investment.</p>
-                        <a href="#contact" class="btn btn-primary" data-nav>Build Your Ecosystem</a>
-                    </div>
-                </div>
-            </section>
-        </section>
-
-        <!-- PAGE 3: ABOUT US -->
-        <section id="about" class="page">
-            <div class="page-header">
-                <div class="container">
-                    <h1 class="reveal">Architects of <span class="text-gradient">Digital Growth</span></h1>
-                    <p class="reveal">We are a collective of strategists, creatives, and technologists dedicated to transforming ambitious brands into market leaders.</p>
-                </div>
-            </div>
-
-            <section class="section">
-                <div class="container">
-                    <div class="grid grid-2" style="margin-bottom: var(--spacing-lg);">
-                        <div class="reveal">
-                            <h3 style="margin-bottom: 1rem;">Our Story</h3>
-                            <p style="margin-bottom: 1rem;">Founded in 2009, Nexus Growth Studio began with a simple observation: most marketing agencies focus on vanity metrics rather than business outcomes. We set out to build a different kind of partner—one that combines the analytical rigor of a management consultancy with the creative firepower of an award-winning studio.</p>
-                            <p>Today, we operate globally, serving Fortune 500 companies and high-growth startups with the same level of dedication, transparency, and strategic excellence.</p>
-                        </div>
-                        <div class="reveal">
-                            <h3 style="margin-bottom: 1rem;">Our Mission & Vision</h3>
-                            <p style="margin-bottom: 1rem;"><strong>Mission:</strong> To democratize access to enterprise-grade marketing technology and strategy, enabling brands of all sizes to achieve sustainable, measurable growth.</p>
-                            <p><strong>Vision:</strong> To be the world's most trusted growth partner, recognized for setting the standard in digital marketing innovation, ethical business practices, and client success.</p>
-                        </div>
-                    </div>
-
-                    <h3 class="reveal" style="text-align: center; margin-bottom: var(--spacing-md);">Core Values</h3>
-                    <div class="grid grid-4" style="margin-bottom: var(--spacing-lg);">
-                        <div class="value-card reveal">
-                            <div class="value-icon">📊</div>
-                            <h4>Data-Driven</h4>
-                            <p style="font-size: 0.95rem;">Every decision is backed by rigorous analysis and real-time performance data.</p>
-                        </div>
-                        <div class="value-card reveal">
-                            <div class="value-icon">🤝</div>
-                            <h4>Radical Transparency</h4>
-                            <p style="font-size: 0.95rem;">No black boxes. Full visibility into strategies, spending, and results.</p>
-                        </div>
-                        <div class="value-card reveal">
-                            <div class="value-icon">🚀</div>
-                            <h4>Relentless Innovation</h4>
-                            <p style="font-size: 0.95rem;">We continuously test, learn, and adopt emerging technologies to keep you ahead.</p>
-                        </div>
-                        <div class="value-card reveal">
-                            <div class="value-icon">🎯</div>
-                            <h4>Outcome Obsessed</h4>
-                            <p style="font-size: 0.95rem;">We measure our success solely by the tangible business growth we deliver.</p>
-                        </div>
-                    </div>
-
-                    <h3 class="reveal" style="text-align: center; margin-bottom: var(--spacing-md);">Leadership Team</h3>
-                    <div class="grid grid-4" style="margin-bottom: var(--spacing-lg);">
-                        <div class="team-card reveal">
-                            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=80" alt="CEO" class="team-image" loading="lazy">
-                            <div class="team-info">
-                                <h4>James Mitchell</h4>
-                                <p style="font-size: 0.875rem; color: var(--color-gray);">Chief Executive Officer</p>
-                            </div>
-                        </div>
-                        <div class="team-card reveal">
-                            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80" alt="CSO" class="team-image" loading="lazy">
-                            <div class="team-info">
-                                <h4>Sarah Chen</h4>
-                                <p style="font-size: 0.875rem; color: var(--color-gray);">Chief Strategy Officer</p>
-                            </div>
-                        </div>
-                        <div class="team-card reveal">
-                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=400&q=80" alt="CCO" class="team-image" loading="lazy">
-                            <div class="team-info">
-                                <h4>David Park</h4>
-                                <p style="font-size: 0.875rem; color: var(--color-gray);">Chief Creative Officer</p>
-                            </div>
-                        </div>
-                        <div class="team-card reveal">
-                            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=400&q=80" alt="CTO" class="team-image" loading="lazy">
-                            <div class="team-info">
-                                <h4>Elena Rodriguez</h4>
-                                <p style="font-size: 0.875rem; color: var(--color-gray);">Chief Technology Officer</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <h3 class="reveal" style="margin-bottom: var(--spacing-md);">Growth Journey</h3>
-                    <div class="reveal">
-                        <div class="milestone">
-                            <div class="milestone-year">2009</div>
-                            <div>
-                                <h4>Foundation</h4>
-                                <p style="font-size: 0.95rem;">Nexus Growth Studio founded with a focus on data-driven SEO and PPC.</p>
-                            </div>
-                        </div>
-                        <div class="milestone">
-                            <div class="milestone-year">2015</div>
-                            <div>
-                                <h4>Global Expansion</h4>
-                                <p style="font-size: 0.95rem;">Opened offices in London and Singapore, serving international enterprise clients.</p>
-                            </div>
-                        </div>
-                        <div class="milestone">
-                            <div class="milestone-year">2020</div>
-                            <div>
-                                <h4>Technology Integration</h4>
-                                <p style="font-size: 0.95rem;">Launched proprietary AI-driven marketing analytics platform.</p>
-                            </div>
-                        </div>
-                        <div class="milestone">
-                            <div class="milestone-year">2024</div>
-                            <div>
-                                <h4>Industry Recognition</h4>
-                                <p style="font-size: 0.95rem;">Named "Digital Marketing Agency of the Year" by Global Tech Awards.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <section class="section section-dark" style="text-align: center;">
-                <div class="container">
-                    <h2 class="reveal">Partner With the Best</h2>
-                    <p class="reveal" style="margin: 1rem auto 2rem; max-width: 600px;">Join the hundreds of brands that have accelerated their growth with Nexus.</p>
-                    <a href="#contact" class="btn btn-primary reveal" data-nav>Start the Conversation</a>
-                </div>
-            </section>
-        </section>
-
-        <!-- PAGE 4: CONTACT -->
-        <section id="contact" class="page">
-            <div class="page-header">
-                <div class="container">
-                    <h1 class="reveal">Let's Build Something <span class="text-gradient">Extraordinary</span></h1>
-                    <p class="reveal">Ready to accelerate your growth? Tell us about your project and we'll respond within 24 hours.</p>
-                </div>
-            </div>
-
-            <section class="section">
-                <div class="container">
-                    <div class="contact-grid">
-                        <!-- Contact Info -->
-                        <div class="contact-info-card reveal">
-                            <h3 style="margin-bottom: 2rem;">Contact Information</h3>
-                            
-                            <div class="contact-detail">
-                                <div class="contact-icon">✉</div>
-                                <div>
-                                    <p style="font-size: 0.875rem; margin-bottom: 0.25rem;">Email Us</p>
-                                    <p style="color: var(--color-white); font-weight: 600;">hello@nexusgrowth.com</p>
-                                </div>
-                            </div>
-
-                            <div class="contact-detail">
-                                <div class="contact-icon">📞</div>
-                                <div>
-                                    <p style="font-size: 0.875rem; margin-bottom: 0.25rem;">Call Us</p>
-                                    <p style="color: var(--color-white); font-weight: 600;">+1 (800) 555-0199</p>
-                                </div>
-                            </div>
-
-                            <div class="contact-detail">
-                                <div class="contact-icon">📍</div>
-                                <div>
-                                    <p style="font-size: 0.875rem; margin-bottom: 0.25rem;">Headquarters</p>
-                                    <p style="color: var(--color-white); font-weight: 600;">100 Innovation Drive, New York, NY 10001</p>
-                                </div>
-                            </div>
-
-                            <div style="margin-top: 3rem;">
-                                <p style="margin-bottom: 1rem; font-weight: 600;">Follow Us</p>
-                                <div class="social-links">
-                                    <a href="#" class="social-link" aria-label="LinkedIn">in</a>
-                                    <a href="#" class="social-link" aria-label="Twitter">X</a>
-                                    <a href="#" class="social-link" aria-label="Instagram">IG</a>
-                                </div>
-                            </div>
-
-                            <div style="margin-top: 3rem; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.1);">
-                                <h4 style="margin-bottom: 1rem;">Prefer a quick chat?</h4>
-                                <a href="#" class="btn btn-primary" style="width: 100%;">Schedule a 15-Min Call</a>
-                            </div>
-                        </div>
-
-                        <!-- Contact Form -->
-                        <div class="reveal">
-                            <div class="form-success" id="formSuccess">
-                                <strong>Thank you!</strong> Your inquiry has been received. Our team will review your project details and contact you within 24 hours.
-                                <p class="form-disclaimer" style="color: var(--color-success); margin-top: 0.5rem;">Note: This is a frontend demonstration. Backend integration is required for actual message delivery.</p>
-                            </div>
-
-                            <form id="contactForm" novalidate>
-                                <div class="grid grid-2">
-                                    <div class="form-group">
-                                        <label class="form-label" for="fullName">Full Name *</label>
-                                        <input type="text" id="fullName" class="form-input" required>
-                                        <span class="form-error">Please enter your full name</span>
-                                    </div>
-                                    <div class="form-group">
-                                        <label class="form-label" for="email">Business Email *</label>
-                                        <input type="email" id="email" class="form-input" required>
-                                        <span class="form-error">Please enter a valid business email</span>
-                                    </div>
-                                </div>
-
-                                <div class="grid grid-2">
-                                    <div class="form-group">
-                                        <label class="form-label" for="company">Company Name *</label>
-                                        <input type="text" id="company" class="form-input" required>
-                                        <span class="form-error">Please enter your company name</span>
-                                    </div>
-                                    <div class="form-group">
-                                        <label class="form-label" for="website">Website URL</label>
-                                        <input type="url" id="website" class="form-input" placeholder="https://">
-                                    </div>
-                                </div>
-
-                                <div class="grid grid-2">
-                                    <div class="form-group">
-                                        <label class="form-label" for="service">Service Interested In *</label>
-                                        <select id="service" class="form-select" required>
-                                            <option value="">Select a service...</option>
-                                            <option value="ecommerce">E-commerce & Marketplace Marketing</option>
-                                            <option value="book">Book & Author Marketing</option>
-                                            <option value="social">Social Media Marketing</option>
-                                            <option value="paid">Paid Advertising & Performance</option>
-                                            <option value="branding">Branding & Creative Services</option>
-                                            <option value="seo">SEO & Content Marketing</option>
-                                            <option value="other">Other / Multiple Services</option>
-                                        </select>
-                                        <span class="form-error">Please select a service</span>
-                                    </div>
-                                    <div class="form-group">
-                                        <label class="form-label" for="budget">Estimated Marketing Budget *</label>
-                                        <select id="budget" class="form-select" required>
-                                            <option value="">Select budget range...</option>
-                                            <option value="5k-10k">$5,000 - $10,000 / month</option>
-                                            <option value="10k-25k">$10,000 - $25,000 / month</option>
-                                            <option value="25k-50k">$25,000 - $50,000 / month</option>
-                                            <option value="50k+">$50,000+ / month</option>
-                                        </select>
-                                        <span class="form-error">Please select a budget range</span>
-                                    </div>
-                                </div>
-
-                                <div class="form-group">
-                                    <label class="form-label" for="message">Project Description *</label>
-                                    <textarea id="message" class="form-textarea" placeholder="Tell us about your goals, challenges, and timeline..." required></textarea>
-                                    <span class="form-error">Please describe your project</span>
-                                </div>
-
-                                <button type="submit" class="btn btn-primary" style="width: 100%;" id="submitBtn">
-                                    <span>Send Inquiry</span>
-                                </button>
-                                
-                                <p class="form-disclaimer">By submitting this form, you agree to our privacy policy. We respect your data and will never share it with third parties.</p>
-                            </form>
-
-                            <!-- FAQ Section -->
-                            <div style="margin-top: var(--spacing-lg);">
-                                <h3 style="margin-bottom: 1.5rem;">Frequently Asked Questions</h3>
-                                
-                                <div class="faq-item">
-                                    <button class="faq-question" aria-expanded="false">
-                                        What is your typical onboarding process?
-                                    </button>
-                                    <div class="faq-answer">
-                                        <div class="faq-answer-content">
-                                            Our onboarding begins with a comprehensive discovery audit, followed by a strategic roadmap presentation. Once approved, we establish KPIs, integrate tracking systems, and launch our first campaigns within 14-21 days.
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <div class="faq-item">
-                                    <button class="faq-question" aria-expanded="false">
-                                        Do you work with startups or only enterprise companies?
-                                    </button>
-                                    <div class="faq-answer">
-                                        <div class="faq-answer-content">
-                                            We work with both. While we have extensive enterprise experience, we also partner with high-growth startups that have product-market fit and are ready to scale aggressively with dedicated marketing budgets.
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <div class="faq-item">
-                                    <button class="faq-question" aria-expanded="false">
-                                        How do you measure and report on ROI?
-                                    </button>
-                                    <div class="faq-answer">
-                                        <div class="faq-answer-content">
-                                            We provide real-time dashboards and comprehensive monthly reports detailing spend, conversions, customer acquisition cost (CAC), lifetime value (LTV), and overall return on ad spend (ROAS).
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <div class="faq-item">
-                                    <button class="faq-question" aria-expanded="false">
-                                        What makes Nexus different from other agencies?
-                                    </button>
-                                    <div class="faq-answer">
-                                        <div class="faq-answer-content">
-                                            We combine elite creative talent with deep technical expertise and proprietary data models. We don't just execute tactics; we architect comprehensive growth ecosystems tailored to your specific business model.
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-        </section>
-    </main>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-grid">
-                <div class="footer-brand">
-                    <a href="#home" class="logo" data-nav style="color: var(--color-white);">
-                        <div class="logo-icon"></div>
-                        Nexus Growth
-                    </a>
-                    <p>A next-generation marketing studio combining strategy, creativity, technology and performance marketing to accelerate business growth.</p>
-                </div>
-                
-                <div>
-                    <h4 class="footer-title">Services</h4>
-                    <ul class="footer-links">
-                        <li><a href="#services" data-nav>E-commerce Marketing</a></li>
-                        <li><a href="#services" data-nav>Paid Advertising</a></li>
-                        <li><a href="#services" data-nav>SEO & Content</a></li>
-                        <li><a href="#services" data-nav>Branding</a></li>
-                    </ul>
-                </div>
-
-                <div>
-                    <h4 class="footer-title">Company</h4>
-                    <ul class="footer-links">
-                        <li><a href="#about" data-nav>About Us</a></li>
-                        <li><a href="#about" data-nav>Careers</a></li>
-                        <li><a href="#contact" data-nav>Contact</a></li>
-                        <li><a href="#">Privacy Policy</a></li>
-                    </ul>
-                </div>
-
-                <div>
-                    <h4 class="footer-title">Connect</h4>
-                    <ul class="footer-links">
-                        <li><a href="#">LinkedIn</a></li>
-                        <li><a href="#">Twitter / X</a></li>
-                        <li><a href="#">Instagram</a></li>
-                        <li><a href="#">hello@nexusgrowth.com</a></li>
-                    </ul>
-                </div>
-            </div>
-
-            <div class="footer-bottom">
-                <p>&copy; 2024 Nexus Growth Studio. All rights reserved.</p>
-                <div class="social-links">
-                    <a href="#" class="social-link" aria-label="LinkedIn">in</a>
-                    <a href="#" class="social-link" aria-label="Twitter">X</a>
-                    <a href="#" class="social-link" aria-label="Instagram">IG</a>
-                </div>
-            </div>
-        </div>
-    </footer>
-
-    <!-- Back to Top -->
-    <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
-
-    <!-- JavaScript -->
-    <script>
-        // =========================================
-        // 1. PRELOADER
-        // =========================================
-        window.addEventListener('load', () => {
-            const preloader = document.getElementById('preloader');
-            setTimeout(() => {
-                preloader.classList.add('hidden');
-            }, 500);
-        });
-
-        // =========================================
-        // 2. ROUTING & NAVIGATION
-        // =========================================
-        const Router = {
-            init() {
-                this.handleInitialRoute();
-                window.addEventListener('hashchange', () => this.handleRoute());
-                
-                // Intercept nav clicks for smooth transition
-                document.querySelectorAll('[data-nav]').forEach(link => {
-                    link.addEventListener('click', (e) => {
-                        const href = link.getAttribute('href');
-                        if (href && href.startsWith('#')) {
-                            e.preventDefault();
-                            window.location.hash = href;
-                            this.closeMobileMenu();
-                        }
-                    });
-                });
-            },
-
-            handleInitialRoute() {
-                const hash = window.location.hash || '#home';
-                this.navigateTo(hash.replace('#', ''));
-            },
-
-            handleRoute() {
-                const hash = window.location.hash.replace('#', '') || 'home';
-                this.navigateTo(hash);
-            },
-
-            navigateTo(pageId) {
-                // Hide all pages
-                document.querySelectorAll('.page').forEach(page => {
-                    page.classList.remove('active');
-                });
-
-                // Show target page
-                const targetPage = document.getElementById(pageId);
-                if (targetPage) {
-                    targetPage.classList.add('active');
-                    window.scrollTo({ top: 0, behavior: 'smooth' });
-                    
-                    // Update active nav state
-                    document.querySelectorAll('.nav-link').forEach(link => {
-                        link.classList.remove('active');
-                        if (link.getAttribute('href') === `#${pageId}`) {
-                            link.classList.add('active');
-                        }
-                    });
-
-                    // Re-trigger animations for new page
-                    setTimeout(() => {
-                        this.observeElements();
-                        if (pageId === 'home') {
-                            this.observeMetrics();
-                        }
-                    }, 100);
-                }
-            },
-
-            closeMobileMenu() {
-                document.getElementById('navMenu').classList.remove('active');
-                document.getElementById('mobileToggle').classList.remove('active');
-            },
-
-            observeElements() {
-                const observer = new IntersectionObserver((entries) => {
-                    entries.forEach(entry => {
-                        if (entry.isIntersecting) {
-                            entry.target.classList.add('visible');
-                        }
-                    });
-                }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
-
-                document.querySelectorAll('.reveal').forEach(el => {
-                    observer.observe(el);
-                });
-            },
-
-            observeMetrics() {
-                const observer = new IntersectionObserver((entries) => {
-                    entries.forEach(entry => {
-                        if (entry.isIntersecting) {
-                            this.animateCounters();
-                            observer.unobserve(entry.target);
-                        }
-                    });
-                }, { threshold: 0.5 });
-
-                const metricsContainer = document.getElementById('metricsContainer');
-                if (metricsContainer) {
-                    observer.observe(metricsContainer);
-                }
-            },
-
-            animateCounters() {
-                document.querySelectorAll('.metric-number').forEach(counter => {
-                    const target = parseFloat(counter.getAttribute('data-target'));
-                    const isDecimal = target % 1 !== 0;
-                    const duration = 2000;
-                    const step = target / (duration / 16);
-                    let current = 0;
-
-                    const updateCounter = () => {
-                        current += step;
-                        if (current < target) {
-                            counter.textContent = isDecimal ? current.toFixed(1) : Math.floor(current);
-                            requestAnimationFrame(updateCounter);
-                        } else {
-                            counter.textContent = isDecimal ? target.toFixed(1) : target;
-                            if (!isDecimal && target > 100) {
-                                counter.textContent += '+';
-                            }
-                        }
-                    };
-                    updateCounter();
-                });
-            }
-        };
-
-        // =========================================
-        // 3. UI INTERACTIONS
-        // =========================================
-        const UI = {
-            init() {
-                this.headerScroll();
-                this.mobileMenu();
-                this.backToTop();
-                this.faqAccordion();
-                this.formValidation();
-            },
-
-            headerScroll() {
-                const header = document.getElementById('header');
-                window.addEventListener('scroll', () => {
-                    if (window.scrollY > 50) {
-                        header.classList.add('scrolled');
-                    } else {
-                        header.classList.remove('scrolled');
-                    }
-                });
-            },
-
-            mobileMenu() {
-                const toggle = document.getElementById('mobileToggle');
-                const menu = document.getElementById('navMenu');
-                
-                toggle.addEventListener('click', () => {
-                    toggle.classList.toggle('active');
-                    menu.classList.toggle('active');
-                });
-
-                // Close on outside click
-                document.addEventListener('click', (e) => {
-                    if (!menu.contains(e.target) && !toggle.contains(e.target)) {
-                        toggle.classList.remove('active');
-                        menu.classList.remove('active');
-                    }
-                });
-            },
-
-            backToTop() {
-                const btn = document.getElementById('backToTop');
-                window.addEventListener('scroll', () => {
-                    if (window.scrollY > 500) {
-                        btn.classList.add('visible');
-                    } else {
-                        btn.classList.remove('visible');
-                    }
-                });
-
-                btn.addEventListener('click', () => {
-                    window.scrollTo({ top: 0, behavior: 'smooth' });
-                });
-            },
-
-            faqAccordion() {
-                document.querySelectorAll('.faq-question').forEach(button => {
-                    button.addEventListener('click', () => {
-                        const item = button.parentElement;
-                        const answer = item.querySelector('.faq-answer');
-                        const isActive = item.classList.contains('active');
-
-                        // Close all
-                        document.querySelectorAll('.faq-item').forEach(faq => {
-                            faq.classList.remove('active');
-                            faq.querySelector('.faq-answer').style.maxHeight = null;
-                            faq.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
-                        });
-
-                        // Open clicked if it wasn't active
-                        if (!isActive) {
-                            item.classList.add('active');
-                            answer.style.maxHeight = answer.scrollHeight + 'px';
-                            button.setAttribute('aria-expanded', 'true');
-                        }
-                    });
-                });
-            },
-
-            formValidation() {
-                const form = document.getElementById('contactForm');
-                const submitBtn = document.getElementById('submitBtn');
-                const successMsg = document.getElementById('formSuccess');
-
-                form.addEventListener('submit', (e) => {
-                    e.preventDefault();
-                    let isValid = true;
-
-                    // Clear previous errors
-                    form.querySelectorAll('.form-group').forEach(group => {
-                        group.classList.remove('error');
-                    });
-
-                    // Validate required fields
-                    const requiredFields = ['fullName', 'email', 'company', 'service', 'budget', 'message'];
-                    requiredFields.forEach(fieldId => {
-                        const field = document.getElementById(fieldId);
-                        const group = field.closest('.form-group');
-                        
-                        if (!field.value.trim()) {
-                            group.classList.add('error');
-                            isValid = false;
-                        }
-
-                        // Email validation
-                        if (fieldId === 'email' && field.value) {
-                            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-                            if (!emailRegex.test(field.value)) {
-                                group.classList.add('error');
-                                isValid = false;
-                            }
-                        }
-                    });
-
-                    if (isValid) {
-                        // Simulate loading
-                        const originalText = submitBtn.innerHTML;
-                        submitBtn.innerHTML = '<span>Sending...</span>';
-                        submitBtn.disabled = true;
-
-                        setTimeout(() => {
-                            form.reset();
-                            submitBtn.innerHTML = originalText;
-                            submitBtn.disabled = false;
-                            successMsg.style.display = 'block';
-                            
-                            // Hide success message after 5 seconds
-                            setTimeout(() => {
-                                successMsg.style.display = 'none';
-                            }, 8000);
-                            
-                            // Scroll to success message
-                            successMsg.scrollIntoView({ behavior: 'smooth', block: 'center' });
-                        }, 1500);
-                    } else {
-                        // Scroll to first error
-                        const firstError = form.querySelector('.form-group.error');
-                        if (firstError) {
-                            firstError.scrollIntoView({ behavior: 'smooth', block: 'center' });
-                        }
-                    }
-                });
-
-                // Real-time validation removal
-                form.querySelectorAll('.form-input, .form-select, .form-textarea').forEach(field => {
-                    field.addEventListener('input', () => {
-                        field.closest('.form-group').classList.remove('error');
-                    });
-                });
-            }
-        };
-
-        // =========================================
-        // 4. INITIALIZATION
-        // =========================================
-        document.addEventListener('DOMContentLoaded', () => {
-            Router.init();
-            UI.init();
-        });
-
-        // Handle browser back/forward buttons
-        window.addEventListener('popstate', () => {
-            Router.handleRoute();
-        });
-    </script>
+<body data-page="home">
+<script>document.documentElement.className='js'</script>
+<a class="skip" href="#main" data-skip>Skip to content</a>
+<header class="nav" id="nav">
+ <div class="wrap">
+  <a class="logo" href="#/home" aria-label="Global Elite Marketing Studio, home"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M2 36L20 3l18 33H27l-7-15-7 15z" fill="#4169FF"/><circle cx="20" cy="33" r="4" fill="#7957FF"/></svg><span>Global Elite<small>Marketing Studio</small></span></a>
+  <button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><i></i><i></i></button>
+  <nav class="menu" id="menu" aria-label="Main"><a href="#/home">Home</a><a href="#/services">Services</a><a href="#/about">About Us</a><a href="#/contact">Contact</a><a class="btn primary" href="#/contact/inquiry">Let's Talk</a></nav>
+ </div>
+</header>
+
+<main id="main" tabindex="-1">
+<!-- ================= HOME ================= -->
+<div class="view" id="home">
+ <section class="hero dark" aria-labelledby="h-home"><div class="wrap grid">
+  <div>
+   <p class="label">Global strategy · Creative · Performance</p>
+   <h1 id="h-home"><span class="line">We Engineer Growth.</span><span class="line serif" style="--d:.15s">We Build Brands.</span><span class="line" style="--d:.3s">We Create Market Leaders.</span></h1>
+   <p class="lead">A global marketing studio combining strategic intelligence, creative excellence and performance-driven marketing to transform ambitious businesses into influential brands.</p>
+   <div class="btns"><a class="btn primary" href="#/services">Explore Our Services</a><a class="btn" href="#/contact/inquiry">Start a Project</a></div>
+   <p class="cred label"><i></i>Integrated capability across 10 marketing disciplines</p>
+  </div>
+  <div class="orb" id="orb">
+   <svg viewBox="0 0 500 500" aria-hidden="true"><defs><radialGradient id="s" cx=".3" cy=".25" r=".85"><stop stop-color="#DCE6FF"/><stop offset=".3" stop-color="#4169FF"/><stop offset=".7" stop-color="#351c91"/><stop offset="1" stop-color="#080D1A"/></radialGradient><linearGradient id="l" x2="1" y2="1"><stop stop-color="#7957FF"/><stop offset="1" stop-color="#4169FF" stop-opacity=".05"/></linearGradient></defs>
+    <g fill="none" stroke="url(#l)"><ellipse cx="250" cy="250" rx="235" ry="85" transform="rotate(-24 250 250)"/><ellipse cx="250" cy="250" rx="215" ry="125" transform="rotate(38 250 250)"/><circle cx="250" cy="250" r="190" stroke-dasharray="2 9"/></g>
+    <circle class="float" cx="250" cy="245" r="128" fill="url(#s)"/>
+    <path d="M25 345C150 410 360 245 470 140" fill="none" stroke="#DCE6FF" stroke-width="2"/>
+    <g class="float" fill="url(#l)" stroke="#ffffff66"><path d="M370 60l55 25-20 55-55-25z"/><path d="M80 300l45-12 12 45-45 12z"/></g><circle cx="470" cy="140" r="7" fill="#fff"/></svg>
+   <div class="glass g1 float"><span class="label">Signal · sample</span><b>Search ↗</b></div>
+   <div class="glass g2 float"><span class="label">Channel mix · sample</span><b>● ● ● ○</b></div>
+   <div class="glass g3 float"><span class="label">Creative testing</span><b>A / B</b></div>
+  </div>
+ </div></section>
+
+ <section class="strip" aria-label="Capabilities"><div class="wrap grid">
+  <div><span class="label">Client logos</span><div class="logos"><span>CLIENT LOGO</span><span>CLIENT LOGO</span><span>CLIENT LOGO</span></div></div>
+  <div><span class="label">Industries we can serve</span><p>Consumer goods · Publishing · Technology · Professional services · Retail</p></div>
+  <div><span class="label">Platform expertise</span><p>Amazon · Google · Meta · TikTok · LinkedIn · YouTube · Shopify</p></div>
+  <div><span class="label">Capabilities</span><p>Strategy · Creative · Media · Search · Commerce · Automation</p></div>
+ </div></section>
+
+ <section class="sec"><div class="wrap grid intro">
+  <div class="rv"><p class="giant" aria-hidden="true">10</p><p class="label">Disciplines · one growth system</p></div>
+  <div class="rv" style="--d:.15s"><h2>More Than Marketing. A Strategic Engine for Business Growth.</h2><p class="lead" style="margin-top:2rem">We connect research, positioning, creative and media into a single plan, so each channel strengthens the next. The work starts with your business objectives and is measured against them.</p><ul class="tags label"><li>Strategy first</li><li>Creative with purpose</li><li>Measured honestly</li></ul><div class="btns"><a class="tlink" href="#/about">Discover our studio →</a></div></div>
+ </div></section>
+
+ <section class="sec cloud"><div class="wrap">
+  <div class="head rv"><p class="label">Selected capabilities</p><h2>Built to move markets,<br><span class="serif">channel by channel.</span></h2></div>
+  <div class="bento" id="preview"></div>
+  <div class="btns"><a class="btn primary" href="#/services">View All Services</a></div>
+ </div></section>
+
+ <section class="sec dash obsidian"><div class="wrap">
+  <div class="head rv"><p class="label">Performance console</p><h2>Results deserve proof.</h2><p><span class="badge">Sample values — replace with verified figures</span></p></div>
+  <div class="metrics">
+   <div class="metric rv"><span class="label">Campaigns managed</span><strong data-count="250">250</strong><span class="badge">Sample</span></div>
+   <div class="metric rv" style="--d:.1s"><span class="label">Brands supported</span><strong data-count="80">80</strong><span class="badge">Sample</span></div>
+   <div class="metric rv" style="--d:.2s"><span class="label">Markets reached</span><strong data-count="12">12</strong><span class="badge">Sample</span></div>
+   <div class="metric rv" style="--d:.3s"><span class="label">Marketing investment managed</span><strong data-count="5" data-pre="$" data-suf="M">$5M</strong><span class="badge">Sample</span></div>
+  </div>
+  <svg class="spark rv" viewBox="0 0 1200 150" preserveAspectRatio="none" role="img" aria-label="Decorative sample trend line"><path d="M0 135C120 120 170 140 270 105S430 118 540 82S720 100 830 55S1040 62 1200 8" fill="none" stroke="#4169FF" stroke-width="3"/></svg>
+ </div></section>
+
+ <section class="sec"><div class="wrap">
+  <div class="head rv"><p class="label">Featured case studies</p><h2>Strategy, shown at work.</h2><p><span class="badge">Illustrative scenarios — not real clients or results</span></p></div>
+  <div id="cases"></div>
+ </div></section>
+
+ <section class="sec cloud"><div class="wrap"><div class="head rv"><p class="label">Our methodology</p><h2>Four movements. One momentum.</h2></div>
+  <ol class="steps"><li class="rv"><b>01</b><h3>Discover</h3><p>Research, analysis, market intelligence and business objectives.</p></li><li class="rv" style="--d:.1s"><b>02</b><h3>Strategize</h3><p>Develop a tailored marketing strategy and growth roadmap.</p></li><li class="rv" style="--d:.2s"><b>03</b><h3>Execute</h3><p>Launch campaigns, create assets, optimize performance and manage platforms.</p></li><li class="rv" style="--d:.3s"><b>04</b><h3>Scale</h3><p>Analyze results, refine strategies and identify new growth opportunities.</p></li></ol>
+ </div></section>
+
+ <section class="sec quote" aria-roledescription="carousel" aria-label="Testimonials"><div class="wrap rv"><p class="label">Client voices · <span class="badge">Placeholders</span></p>
+  <div aria-live="polite" style="margin-top:2.5rem"><blockquote id="q-text"></blockquote><div class="who"><div class="avatar" role="img" aria-label="Client photo placeholder"></div><div><b id="q-name"></b><br><span id="q-role"></span></div></div></div>
+  <div class="arrows"><button data-q="-1" aria-label="Previous testimonial">←</button><button data-q="1" aria-label="Next testimonial">→</button><span class="label" id="q-n"></span></div>
+ </div></section>
+
+ <section class="sec cta dark"><div class="wrap rv"><p class="label">Begin the conversation</p><h2>Your Next Chapter of Growth Starts Here.</h2><div class="btns"><a class="btn light" href="#/contact/inquiry">Let's Build Something Great</a></div></div></section>
+
+ <section class="sec obsidian"><div class="wrap">
+  <div class="head rv"><p class="label">Certifications, accreditations &amp; licences</p><h2>Certified Expertise. Trusted Standards. Proven Commitment.</h2><p class="lead">We believe professional excellence is demonstrated through continuous learning, recognized industry credentials, responsible business practices and transparent partnerships.</p><p><span class="badge">All entries await verified credentials. No certification or partnership is claimed.</span></p></div>
+  <div class="certs" id="certs"></div>
+ </div></section>
+</div>
+
+<!-- ================= SERVICES ================= -->
+<div class="view" id="services" hidden>
+ <section class="sec shero"><div class="wrap"><p class="label">Capabilities platform / 10 modules</p><h1 style="margin:1.5rem 0"><span class="line">Everything Your Brand Needs to Compete.</span><span class="line" style="--d:.2s"><span>Grow. Dominate.</span></span></h1><p class="lead">Our integrated approach plans marketplace, media, content and creative together. Choose a single capability or combine them into one coordinated program.</p><nav class="index" id="svc-index" aria-label="Service index"></nav></div></section>
+ <nav class="catnav" id="catnav" aria-label="Service categories"></nav>
+ <div id="svc-list"></div>
+ <section class="sec dark" id="ecosystem"><div class="wrap"><div class="head rv"><p class="label">Integrated marketing ecosystem</p><h2>Connected disciplines compound.</h2></div>
+  <div class="eco"><div class="map" id="map"></div><div class="panel" aria-live="polite"><h3 id="eco-t"></h3><p id="eco-d" style="margin-top:1rem"></p><p style="margin-top:1.5rem;color:var(--slate)">Select a node. Branding sets the message, content and SEO earn discovery, paid and social build demand, Amazon and commerce capture it, and email keeps the relationship going.</p></div></div>
+ </div></section>
+ <section class="sec cta obsidian"><div class="wrap rv"><p class="label">Consultation</p><h2>Which capability moves you next?</h2><div class="btns"><a class="btn primary" href="#/contact/inquiry">Request a Consultation</a></div></div></section>
+</div>
+
+<!-- ================= ABOUT ================= -->
+<div class="view about" id="about" hidden>
+ <section class="ahero"><svg viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Abstract black and white architectural composition, placeholder for studio photography"><rect width="1200" height="800" fill="#777"/><path d="M0 800V250l330-120v670z" fill="#292929"/><path d="M330 800V130l290 160v510z" fill="#a8a8a8"/><path d="M700 800V60l500 190v550z" fill="#383838"/><g stroke="#ddd" stroke-opacity=".35" stroke-width="3"><path d="M700 180l500 150M700 300l500 120M700 420l500 90M700 540l500 60M0 360l330-90M0 480l330-65M0 600l330-40M820 105v695M960 160v640M1100 212v588"/></g><circle cx="530" cy="190" r="85" fill="#eee"/></svg>
+  <div class="wrap"><p class="label">About the studio</p><h1 style="margin:1.5rem 0"><span class="line">Built on Vision. Driven by Strategy. Designed for Growth.</span></h1><p class="lead">Global Elite Marketing Studio brings strategists, creatives and performance specialists to one table, for businesses that want to be known for something and grow because of it.</p></div></section>
+ <section class="sec"><div class="wrap"><div class="grid two"><div class="rv"><p class="label">Our story</p><h2 style="margin-top:1rem">Good marketing begins by <i>listening.</i></h2></div><div class="art mono-img rv" data-art="2"></div></div>
+  <div class="cols"><p class="drop">Our studio is organized around a simple idea: ambitious businesses are better served when strategy, creative and measurement stop working in separate rooms.</p><p>[Company history placeholder: founding year, founders, the problem that started the studio, and how the team has developed since.]</p></div>
+  <ol class="time"><li class="rv"><b>[Year]</b><span>The idea</span><span>[What prompted the studio's creation]</span></li><li class="rv"><b>[Year]</b><span>The practice</span><span>[How the service offering took shape]</span></li><li class="rv"><b>Today</b><span>The studio</span><span>[Current focus and direction]</span></li></ol></div></section>
+ <section class="split"><div class="obsidian rv"><p class="label">Mission</p><h2 style="margin-top:2rem">To turn ambition into durable, measurable growth.</h2><p>We exist to give businesses clear strategy, distinctive creative and accountable execution.</p></div><div class="cloud rv"><p class="label">Vision</p><h2 style="margin-top:2rem">A future where marketing earns trust.</h2><p>We want to help create a market where brands grow by being useful, honest and memorable.</p></div></section>
+ <section class="sec"><div class="wrap"><p class="label">Core values</p><h2 style="margin-top:1rem">What we hold ourselves to.</h2><ul class="values" id="values"></ul></div></section>
+ <section class="sec phil"><div class="wrap rv"><p class="label">Our philosophy</p><blockquote>“Strategy gives direction. Creativity earns attention. Data keeps us honest. Execution makes it real.”</blockquote><p class="lead" style="margin:auto">Effective marketing needs all four working together. Remove one and the others lose much of their force.</p></div></section>
+ <section class="sec cloud"><div class="wrap"><p class="label">How we work</p><h2 style="margin-top:1rem">A professional method, end to end.</h2><ol class="time" id="method"></ol></div></section>
+ <section class="sec"><div class="wrap"><p class="label">Leadership &amp; team · <span class="badge">Placeholder profiles</span></p><h2 style="margin-top:1rem">The people behind the work.</h2><div class="team" id="team"></div></div></section>
+ <section class="sec cloud"><div class="wrap"><p class="label">Company milestones · scroll sideways</p><h2 style="margin-top:1rem">Markers along the way.</h2><ol class="miles" id="miles" tabindex="0" aria-label="Milestones"></ol></div></section>
+ <section class="sec cta obsidian"><div class="wrap rv"><h2>Let's Build Something That Matters.</h2><div class="btns"><a class="btn light" href="#/contact">Contact the Studio</a></div></div></section>
+</div>
+
+<!-- ================= CONTACT ================= -->
+<div class="view contact" id="contact" hidden>
+ <section class="sec chero"><div class="wrap grid">
+  <div><p class="label">Private consultation</p><h1>Let's Talk About Your Next Stage of Growth.</h1><p class="lead">Tell us where your business is and where you want it to go. The more context you share, the more useful the first conversation will be.</p>
+   <dl class="info"><div><dt>Business email</dt><dd>[email@yourdomain.com]</dd></div><div><dt>Telephone</dt><dd>[+000 000 000 0000]</dd></div><div><dt>Office address</dt><dd>[Street, City, Country]</dd></div><div><dt>Business hours</dt><dd>[Days, hours, time zone]</dd></div></dl>
+   <div class="socials" data-socials></div></div>
+  <form id="inquiry" novalidate aria-labelledby="f-title"><div class="full"><h2 id="f-title" style="font-size:1.8rem">Project inquiry</h2><p class="label">* Required</p></div></form>
+ </div></section>
+ <section class="sec"><div class="wrap grid two"><div class="rv"><p class="label">FAQ</p><h2 style="margin-top:1rem">Before we speak.</h2></div><div class="faq" id="faq"></div></div></section>
+ <section class="sec cta obsidian"><div class="wrap rv"><p class="label">By appointment</p><h2>A focused conversation about what comes next.</h2><div class="btns"><a class="btn primary" href="#/contact/inquiry">Begin Your Inquiry</a></div></div></section>
+</div>
+</main>
+
+<footer><div class="wrap">
+ <a class="logo" href="#/home">Global Elite Marketing Studio</a><p style="max-width:34em;margin-top:1rem">Strategy, creative and performance marketing for ambitious businesses.</p>
+ <div class="fgrid">
+  <div><h4>Explore</h4><ul><li><a href="#/home">Home</a></li><li><a href="#/services">Services</a></li><li><a href="#/about">About Us</a></li><li><a href="#/contact">Contact</a></li></ul></div>
+  <div><h4>Services</h4><ul id="f-svc"></ul></div>
+  <div><h4>Company</h4><ul><li><a href="#/about">Our story</a></li><li><a href="#/services/ecosystem">Marketing ecosystem</a></li><li><a href="#/contact/inquiry">Start a project</a></li><li>Country: [Country]</li><li>Registration no.: [To be supplied]</li><li>Tax ID: [To be supplied]</li></ul></div>
+  <div><h4>Contact</h4><ul><li>[email@yourdomain.com]</li><li>[Telephone]</li><li>[Office address]</li></ul><div class="socials" data-socials></div></div>
+ </div>
+ <div class="legal"><p>© <span id="year">2026</span> Global Elite Marketing Studio. All rights reserved.</p><ul class="socials" style="margin:0"><li><button data-legal="privacy">Privacy Policy</button></li><li><button data-legal="terms">Terms &amp; Conditions</button></li></ul></div>
+</div></footer>
+<dialog id="dlg" aria-labelledby="dlg-t"><h2 id="dlg-t"></h2><div id="dlg-b"></div><form method="dialog" style="all:unset"><button class="btn primary">Close</button></form></dialog>
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+<noscript><p style="padding:2rem">Please enable JavaScript to view the full website.</p></noscript>
+
+<script>
+(()=>{
+'use strict';
+/* ---------- CONFIG: set to your form handler URL (must accept JSON POST and return a 2xx status on success) ---------- */
+const FORM_ENDPOINT='';
+const $=(s,c=document)=>c.querySelector(s),$$=(s,c=document)=>[...c.querySelectorAll(s)];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)');
+const put=(s,h)=>$(s).insertAdjacentHTML('beforeend',h);
+const li=a=>a.map(x=>`<li>${x}</li>`).join('');
+
+/* ---------- DATA ---------- */
+const S=[
+['amazon','Amazon and Marketplace Marketing','Win the shelf where buyers decide.','Amazon PPC Management|Amazon SEO|Amazon Product Listing Optimization|Amazon Storefront Design|Amazon Brand Management|Amazon Sponsored Products|Sponsored Brands|Sponsored Display|Amazon DSP strategy where applicable|Walmart Marketplace Marketing|Marketplace Analytics'],
+['books','Book and Author Marketing','Help the right readers find the right book.','Amazon KDP Marketing|Kindle Book Promotion|Book Launch Strategy|Author Branding|Book SEO|Keyword and Category Research|Reader Acquisition|Goodreads Campaign Strategy|Book Advertising|Author Website Development'],
+['social','Social Media Marketing','Be worth stopping for.','Instagram Marketing|Facebook Marketing|TikTok Marketing|LinkedIn Marketing|YouTube Marketing|Social Media Management|Community Management|Influencer Marketing|Content Calendars|Social Media Advertising'],
+['paid','Paid Advertising and Performance Marketing','Spend with intent. Learn from every impression.','Google Ads|Meta Ads|TikTok Ads|YouTube Ads|LinkedIn Ads|Display Advertising|Retargeting|Lead Generation|Conversion Rate Optimization|Campaign Analytics'],
+['seo','SEO and Content Marketing','Earn attention that keeps arriving.','Technical SEO|On-page SEO|Off-page SEO|Keyword Research|Local SEO|Content Strategy|Blog Management|Copywriting|Content Optimization|Organic Growth Strategy'],
+['brand','Branding and Creative','Look like the leader you intend to be.','Brand Identity|Logo Design|Brand Guidelines|Graphic Design|Creative Direction|Video Editing|Motion Graphics|Advertising Creatives|Presentation Design|Marketing Asset Production'],
+['commerce','E-commerce Marketing and Growth','A smarter path from first click to repeat order.','Shopify Marketing|E-commerce SEO|Product Page Optimization|Conversion Optimization|Email Retention|Shopping Campaigns|Product Photography Strategy|Store Growth Consulting'],
+['email','Email Marketing and Automation','The right message, at a useful moment.','Email Campaign Management|Newsletter Design|Email Automation|Lead Nurturing|Customer Retention|CRM Integration|Marketing Funnels|Lifecycle Marketing'],
+['influencer','Influencer and Partnership Marketing','Borrow nothing. Build trust together.','Influencer Discovery|Creator Partnerships|Influencer Campaign Management|Affiliate Marketing|Brand Partnerships|UGC Campaigns|Creator Content Strategy'],
+['consulting','Business Growth Consulting','Clear decisions before bigger budgets.','Market Research|Competitor Analysis|Brand Positioning|Growth Strategy|Digital Transformation|Marketing Audits|Go-to-Market Strategy|Marketing Performance Consulting']
+].map(([id,name,line,items],i)=>({id,name,line,items:items.split('|'),n:String(i+1).padStart(2,'0')}));
+
+/* Original generated artwork: stands in for photography */
+const art=(v,label)=>{const p=[['#101a3d','#4169FF','#DCE6FF'],['#221647','#7957FF','#e9dfff'],['#14212b','#52a7b8','#f1f5f9'],['#3b2b27','#bd8e79','#f4e8df']][v%4];
+return `<svg viewBox="0 0 600 600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${label||'Abstract artwork, placeholder for photography'}"><rect width="600" height="600" fill="${p[0]}"/><circle cx="${180+v%3*110}" cy="210" r="150" fill="${p[1]}"/><path d="M0 600V${390-v%2*80}L230 270l150 150 220-180v360z" fill="${p[2]}" opacity=".82"/><path d="M90 600V420h170v180M390 600V330h120v270" fill="${p[0]}" opacity=".78"/><g stroke="#fff" opacity=".25"><path d="M200 0v600M400 0v600M0 200h600M0 400h600"/></g></svg>`};
+const person=n=>`<svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Portrait placeholder ${n}"><rect width="400" height="500" fill="#c9c9c9"/><circle cx="200" cy="190" r="82" fill="#666"/><path d="M45 500c0-130 60-205 155-205s155 75 155 205z" fill="#333"/></svg>`;
+
+/* ---------- HOME ---------- */
+const icons=['M6 14h32l-3 24H9zM15 18a7 12 0 0114 0','M6 8c8-3 13 0 16 3 3-3 8-6 16-3v28c-8-3-13 0-16 3-3-3-8-6-16-3zM22 11v28','M8 8h28v22H20l-9 8v-8H8z','M7 37V25m10 12V19m10 18V23m10 14V7','M19 7a12 12 0 100 24 12 12 0 000-24zm9 21l10 10','M22 5l17 17-17 17L5 22zM22 14a8 8 0 100 16','M5 9h6l5 21h18l5-15H13M18 37h1m14 0h1','M6 10h32v24H6zM6 12l16 13 16-13'];
+const blurbs=[['amazon','Amazon Marketing','Listings, advertising and storefronts planned as one marketplace system.'],['books','Book Marketing','Launch strategy and reader acquisition.'],['social','Social Media Marketing','Content and community with a point of view.'],['paid','Paid Advertising','Search, social and display, tested and refined.'],['seo','SEO and Content Marketing','Organic visibility built on useful content.'],['brand','Branding and Creative','Identity and assets that hold together everywhere.'],['commerce','E-commerce Growth','Better stores, stronger retention.'],['email','Marketing Automation','Lifecycle journeys that respect the inbox.']];
+put('#preview',blurbs.map(([id,t,d],i)=>`<a class="tile t${i} rv" href="#/services/${id}"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="${icons[i]}"/></svg><div><h3>${t}</h3><p>${d}</p></div><em>Explore capability →</em></a>`).join(''));
+
+const C=[['Consumer goods · Marketplace','A useful product is hard to find among crowded search results.','Rebuild listings around buyer intent, then structure advertising by search theme.','Listing optimization, Amazon PPC, storefront design','Track organic rank, conversion rate and advertising cost of sales against a baseline.','The Shelf Reset'],
+['Publishing · Author brand','A new title needs readers beyond the author\'s existing circle.','Sequence early-reader outreach, category research and launch-week advertising.','Launch strategy, keyword research, book advertising','Track reader sign-ups, page reads, reviews and sales by channel.','The Second Chapter'],
+['Technology · Lead generation','Traffic arrives, but few visitors become qualified conversations.','Sharpen positioning, align landing pages with ads and add lead nurturing.','Positioning, paid search, conversion optimization, automation','Track qualified leads, cost per lead and sales acceptance rate.','Signal Over Noise']];
+put('#cases',C.map((c,i)=>`<article class="case"><div class="art rv">${art(i,'Illustrative case study artwork')}<span class="badge">Illustrative</span></div><div class="rv"><p class="label">${c[0]}</p><h3 style="margin-top:.8rem">${c[5]}</h3><dl><div><dt>Business challenge</dt><dd>${c[1]}</dd></div><div><dt>Marketing strategy</dt><dd>${c[2]}</dd></div><div><dt>Services delivered</dt><dd>${c[3]}</dd></div><div><dt>Measurable outcome</dt><dd>[Verified result to be supplied]</dd></div><div><dt>Industry</dt><dd>${c[0].split(' · ')[0]}</dd></div></dl><button class="tlink" data-case="${i}">View case study →</button></div></article>`).join(''));
+
+const Q=[1,2,3].map(i=>[['“[Placeholder: a client describes the challenge they brought to the studio.]”','“[Placeholder: a client describes what working with the team was like.]”','“[Placeholder: a client describes a verified outcome in their own words.]”'][i-1],`Client Name ${i} (placeholder)`,'Position title · Company name']);
+let q=0;const showQ=d=>{q=(q+d+Q.length)%Q.length;$('#q-text').textContent=Q[q][0];$('#q-name').textContent=Q[q][1];$('#q-role').textContent=Q[q][2];$('#q-n').textContent=`${q+1} / ${Q.length}`};showQ(0);
+$$('[data-q]').forEach(b=>b.onclick=()=>showQ(+b.dataset.q));
+
+put('#certs',[['Amazon Ads certification / partner credential','Amazon Ads'],['Google Ads certification','Google'],['Google Analytics credential','Google'],['Meta marketing certification','Meta'],['HubSpot Academy certification','HubSpot Academy'],['TikTok Academy credential','TikTok'],['LinkedIn Marketing credential','LinkedIn'],['Business registration & operating licence','[Government authority]'],['Professional marketing membership','[Membership body]'],['Privacy & data protection compliance','[Regulator or assessor]']].map(([t,a])=>`<article class="cert rv"><span class="badge">Placeholder · unverified</span><h3>${t}</h3><dl><div><dt>Authority</dt><dd>${a}</dd></div><div><dt>Credential no.</dt><dd>[To be supplied]</dd></div><div><dt>Valid until</dt><dd>[Date]</dd></div><div><dt>Verification</dt><dd>[Link pending]</dd></div></dl></article>`).join(''));
+
+/* ---------- SERVICES ---------- */
+put('#svc-index',S.map(s=>`<a href="#/services/${s.id}"><b>${s.n}</b>${s.name}</a>`).join(''));
+put('#catnav',S.map(s=>`<a href="#/services/${s.id}" data-cat="${s.id}">${s.n} ${s.name.split(' and ')[0]}</a>`).join(''));
+put('#f-svc',S.slice(0,7).map(s=>`<li><a href="#/services/${s.id}">${s.name}</a></li>`).join(''));
+const hd=s=>`<div class="rv"><span class="num label">Module ${s.n}</span><h2>${s.name}</h2><p class="lead" style="margin-top:1.2rem">${s.line}</p></div>`;
+const list=s=>`<ul class="list">${li(s.items)}</ul>`;
+const wrap=(s,cls,inner)=>`<section class="sec svc ${cls}" id="svc-${s.id}"><div class="wrap">${inner}</div></section>`;
+const bars=[35,48,42,60,55,72,66,80,74,92].map(h=>`<i style="--h:${h}%"></i>`).join('');
+const R={
+amazon:s=>wrap(s,'dark',`<div class="grid two"><div>${hd(s)}${list(s)}</div><div class="panel rv"><div class="row"><span class="label">Marketplace console</span><span class="badge">Sample data</span></div><div class="bars" aria-hidden="true">${bars}</div><div class="row"><div><span class="label">Search rank</span><h3>↗ Rising</h3></div><div><span class="label">Listing health</span><h3>Reviewed</h3></div><div><span class="label">Ad structure</span><h3>By intent</h3></div></div></div></div>`),
+books:s=>wrap(s,'book',`<div class="grid two flip"><div>${hd(s)}${list(s)}</div><div class="shelf rv" aria-hidden="true">${[['#1f3b4d','The Quiet Launch'],['#8a3f2d','Readers First'],['#31452f','The Long Shelf']].map(b=>`<div class="cover" style="background:${b[0]}"><small>SAMPLE COVER</small>${b[1]}<small>Author name</small></div>`).join('')}</div></div>`),
+social:s=>wrap(s,'social',`${hd(s)}<div class="grid two"><div>${list(s)}</div><div class="phones rv" aria-hidden="true"><div class="phone">▶ Behind the brand</div><div class="phone">▶ 3 things to know</div><div class="phone">▶ Ask us anything</div></div></div>`),
+paid:s=>wrap(s,'obsidian perf dash',`<div class="grid two"><div>${hd(s)}</div><div class="panel funnel rv"><div style="--w:100%">IMPRESSION</div><div style="--w:80%">CLICK</div><div style="--w:60%">LEAD</div><div style="--w:40%">CUSTOMER</div></div></div>${list(s)}`),
+seo:s=>wrap(s,'seo',`<div class="grid two">${hd(s)}<p class="rv serif" style="font-size:1.6rem">Search is a question. Good content is a good answer.</p></div><ol>${li(s.items)}</ol>`),
+brand:s=>wrap(s,'cloud',`${hd(s)}<ul class="mosaic">${li(s.items)}</ul>`),
+commerce:s=>wrap(s,'commerce',`${hd(s)}<ul class="hex">${s.items.map((x,i)=>`<li><span class="label">Node 0${i+1}</span><h3 style="margin-top:.6rem">${x}</h3></li>`).join('')}</ul>`),
+email:s=>wrap(s,'cloud',`<div class="grid two"><div>${hd(s)}${list(s)}</div><div class="inbox rv"><div class="tabs" role="tablist" aria-label="Sample automation flows"><button role="tab" data-flow="0" aria-selected="true">Welcome</button><button role="tab" data-flow="1" aria-selected="false">Nurture</button><button role="tab" data-flow="2" aria-selected="false">Win-back</button></div><ol class="flow" id="flow" role="tabpanel" aria-live="polite"></ol></div></div>`),
+influencer:s=>wrap(s,'infl',`<div class="grid two flip"><div>${hd(s)}${list(s)}</div><div class="art rv">${art(3,'Abstract editorial artwork, placeholder for creator photography')}</div></div>`),
+consulting:s=>wrap(s,'consult',`${hd(s)}<table><tbody>${s.items.map((x,i)=>`<tr><td>${s.n}.${i+1}</td><td><b>${x}</b></td><td>${['Evidence','Context','Focus','Direction','Capability','Diagnosis','Launch','Accountability'][i]}</td></tr>`).join('')}</tbody></table>`)
+};
+put('#svc-list',S.map(s=>R[s.id](s)).join(''));
+const F=[['New subscriber joins','Welcome message','Brand story, two days later','First-purchase invitation'],['Guide downloaded','Related insight','Case example','Invite to consultation'],['No activity in 90 days','“Still useful?” check-in','Preference update','Respectful sunset']];
+const showFlow=i=>{$('#flow').innerHTML=li(F[i]);$$('[data-flow]').forEach(b=>b.setAttribute('aria-selected',b.dataset.flow==i))};showFlow(0);
+$$('[data-flow]').forEach(b=>b.onclick=()=>showFlow(+b.dataset.flow));
+
+const E=[['Amazon','Captures demand at the point of purchase. Marketplace search data also informs ads and content.'],['Social','Builds familiarity and surfaces the language customers use.'],['Paid ads','Tests messages quickly and extends what already works.'],['SEO','Earns durable discovery and shows what people are asking.'],['Branding','Gives every channel one recognizable voice and look.'],['Email','Turns first interest into a continuing relationship.'],['Content','Supplies useful material to search, social, email and sales.']];
+const pos=E.map((_,i)=>{const a=i/E.length*2*Math.PI-Math.PI/2;return[50+37*Math.cos(a),50+37*Math.sin(a)]});
+put('#map',`<svg viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke="#4169FF" stroke-width=".35"><circle cx="50" cy="50" r="37" stroke-dasharray="1 1.5"/>${pos.map(p=>`<path d="M50 50L${p}"/>`).join('')}</svg><div class="core">Growth</div>`+E.map((e,i)=>`<button data-eco="${i}" style="--x:${pos[i][0]}%;--y:${pos[i][1]}%">${e[0]}</button>`).join(''));
+const showEco=i=>{$('#eco-t').textContent=E[i][0];$('#eco-d').textContent=E[i][1];$$('[data-eco]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.eco==i))};showEco(4);
+$$('[data-eco]').forEach(b=>b.onclick=()=>showEco(+b.dataset.eco));
+
+/* ---------- ABOUT ---------- */
+$$('[data-art]').forEach(e=>e.innerHTML=art(+e.dataset.art));
+put('#values',[['Excellence','We finish the details others skip.'],['Innovation','We test new ideas against real needs.'],['Integrity','We report what happened, including what did not work.'],['Creativity','We look for the idea that only your brand could own.'],['Accountability','We agree on measures and answer for them.'],['Partnership','We work with your team, openly.'],['Continuous improvement','Every campaign should teach the next.']].map((v,i)=>`<li class="rv"><span class="label">0${i+1}</span><h3>${v[0]}</h3><p>${v[1]}</p></li>`).join(''));
+put('#method',[['Research','Audiences, competitors, channels and existing data.'],['Strategy','Objectives, positioning, budget and roadmap.'],['Creative development','Concepts, messaging and assets ready for testing.'],['Campaign execution','Coordinated launch with clear ownership.'],['Measurement','Tracking tied to business goals.'],['Optimization','Refine audiences, creative and spend on evidence.'],['Scaling','Expand what has proven itself.']].map((m,i)=>`<li class="rv"><b>0${i+1}</b><h3>${m[0]}</h3><span>${m[1]}</span></li>`).join(''));
+put('#team',[1,2,3].map(i=>`<article class="rv"><div class="art">${person(i)}</div><h3>[Full name]</h3><p class="label">[Job title ${i}]</p><p>[Professional biography: background, responsibilities and approach.]</p><p><b>Expertise:</b> [Areas of expertise]</p><button class="tlink" data-soon="LinkedIn profile">LinkedIn →</button></article>`).join(''));
+put('#miles',['Company foundation','First major projects','New service divisions','International expansion','Industry achievements'].map(m=>`<li><b>[Year]</b><h3>${m}</h3><p>[Verified detail to be supplied]</p></li>`).join(''));
+
+/* ---------- CONTACT ---------- */
+const fields=[['name','Full name','text',1,'name'],['email','Business email','email',1,'email'],['company','Company name','text',1,'organization'],['website','Website URL','text',0,'url'],['country','Country','text',1,'country-name'],['industry','Industry','text',0,'off'],['service','Service required',S.map(s=>s.name).concat('Not sure yet'),1],['budget','Marketing budget (USD per month)',['Under 2,500','2,500 – 10,000','10,000 – 50,000','Over 50,000','To be discussed'],0],['timeline','Project timeline',['As soon as possible','1 – 3 months','3 – 6 months','Exploring'],0],['description','Project description','area',1]];
+put('#inquiry',fields.map(([id,l,t,r,ac])=>{const a=`id="${id}" name="${id}" ${r?'required aria-required="true"':''} aria-describedby="${id}-e"`;
+const c=Array.isArray(t)?`<select ${a}><option value="">Select…</option>${t.map(o=>`<option>${o}</option>`).join('')}</select>`:t==='area'?`<textarea ${a} rows="4" maxlength="3000"></textarea>`:`<input ${a} type="${t}" autocomplete="${ac}" maxlength="200">`;
+return `<div class="field ${t==='area'?'full':''}"><label for="${id}">${l}${r?' *':''}</label>${c}<p class="err" id="${id}-e"></p></div>`}).join('')+`<div class="full"><button class="btn primary" type="submit" id="send">Send Inquiry</button></div><p class="full" id="status" role="status"></p>`);
+const form=$('#inquiry');
+const check=el=>{const v=el.value.trim();let m='';
+if(el.required&&!v)m='This field is required.';
+else if(el.id==='email'&&!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v))m='Enter a valid email, such as name@company.com.';
+else if(el.id==='website'&&v&&!/^(https?:\/\/)?([\w-]+\.)+[a-z]{2,}([\/?#]\S*)?$/i.test(v))m='Enter a valid web address, such as company.com.';
+else if(el.id==='description'&&v.length<20)m='Please add a little more detail (at least 20 characters).';
+$(`#${el.id}-e`).textContent=m;el.setAttribute('aria-invalid',!!m);return!m};
+const inputs=()=>$$('input,select,textarea',form);
+form.addEventListener('input',e=>{if(e.target.getAttribute('aria-invalid')==='true')check(e.target)});
+form.addEventListener('submit',async e=>{e.preventDefault();const st=$('#status'),btn=$('#send');st.textContent='';
+const bad=inputs().filter(el=>!check(el));if(bad.length){st.textContent=`Please correct ${bad.length} highlighted field${bad.length>1?'s':''}.`;bad[0].focus();return}
+if(!FORM_ENDPOINT){st.textContent='Your message has NOT been sent. Online submission is not connected yet. Your entries are still in the form so you can copy them.';return}
+btn.disabled=true;btn.textContent='Sending…';form.setAttribute('aria-busy','true');
+const ctl=new AbortController(),timer=setTimeout(()=>ctl.abort(),15000);
+try{const r=await fetch(FORM_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(Object.fromEntries(new FormData(form))),signal:ctl.signal});
+if(!r.ok)throw new Error(r.status);form.reset();inputs().forEach(el=>el.removeAttribute('aria-invalid'));st.textContent='Thank you. Your inquiry was received.'}
+catch(err){st.textContent='We could not confirm delivery. Your entries are saved in the form; please try again.'}
+finally{clearTimeout(timer);btn.disabled=false;btn.textContent='Send Inquiry';form.removeAttribute('aria-busy')}});
+put('#faq',[['What services do you specialize in?','Our services span marketplace, book, social, paid, search, content, brand, e-commerce, email, influencer marketing and growth consulting.'],['Do you work with international clients?','[Confirm countries, languages and time zones served.]'],['Do you offer customized marketing packages?','Scope is shaped around your objectives, channels and budget. [Confirm package options.]'],['How long does it take to launch a campaign?','It depends on scope, approvals and asset readiness. A timeline is agreed after discovery. [Add typical ranges.]'],['Do you work with small and large businesses?','[Confirm business sizes and any minimum budget.]'],['How do you measure campaign success?','We agree on measures tied to your goals before launch, such as qualified leads, sales, acquisition cost or retention.'],['Do you offer ongoing marketing management?','[Confirm retainer terms, reporting frequency and notice period.]']].map(f=>`<details name="faq"><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join(''));
+
+/* ---------- SOCIALS, DIALOGS ---------- */
+$$('[data-socials]').forEach(e=>e.innerHTML=['LinkedIn','Instagram','Facebook','YouTube','X'].map(n=>`<button type="button" data-soon="${n}">${n}</button>`).join(''));
+const dlg=$('#dlg');const open=(t,h)=>{$('#dlg-t').textContent=t;$('#dlg-b').innerHTML=h;dlg.showModal()};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-soon],[data-case],[data-legal]');if(!b)return;
+if(b.dataset.soon)open(b.dataset.soon,'<p>This link has not been supplied yet. Add the verified company URL before launch.</p>');
+else if(b.dataset.case){const c=C[b.dataset.case];open(c[5],`<p class="badge">Illustrative scenario</p><p><b>Challenge:</b> ${c[1]}</p><p><b>Strategy:</b> ${c[2]}</p><p><b>Services:</b> ${c[3]}</p><p><b>How success would be measured:</b> ${c[4]}</p><p><b>Outcome:</b> [Verified result to be supplied]</p>`)}
+else{const p=b.dataset.legal==='privacy';open(p?'Privacy Policy':'Terms & Conditions',`<p class="badge">Placeholder — requires legal review</p><p>${p?'[Describe what data is collected, why, the legal basis, retention, sharing, user rights and a privacy contact.]':'[Describe the services, use of this website, intellectual property, liability, governing law and contact details.]'}</p>`)}});
+
+/* ---------- ROUTER (hash URLs + History API, works from file:// and any host) ---------- */
+const meta={home:['Strategic Growth & Brand Marketing','A marketing studio combining strategy, creative and performance marketing to help ambitious businesses grow.'],services:['Marketing Services','Amazon, book, social, paid, SEO, branding, e-commerce, email, influencer and consulting services.'],about:['About Us','Our story, mission, values, method and team.'],contact:['Contact','Start a project inquiry or request a marketing consultation.']};
+let current;
+function render(scroll=true){const[,p,sub]=location.hash.split('/');const page=meta[p]?p:'home';const changed=page!==current;current=page;
+$$('.view').forEach(v=>v.hidden=v.id!==page);document.body.dataset.page=page;
+$$('#menu a:not(.btn)').forEach(a=>a.getAttribute('href')===`#/${page}`?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+const title=`${meta[page][0]} — Global Elite Marketing Studio`;document.title=title;
+$('meta[name=description]').content=meta[page][1];$('meta[property="og:title"]').content=title;$('meta[property="og:description"]').content=meta[page][1];
+menu(false);if(dlg.open)dlg.close();
+if(scroll){const t=sub&&(sub==='inquiry'?$('#inquiry'):sub==='ecosystem'?$('#ecosystem'):$('#svc-'+sub));
+if(t)requestAnimationFrame(()=>{const y=t.getBoundingClientRect().top+scrollY-(page==='services'?130:90);scrollTo({top:y,behavior:changed||reduce.matches?'instant':'smooth'})});
+else scrollTo({top:0,behavior:'instant'})}
+onScroll()}
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#/"]');if(!a||e.metaKey||e.ctrlKey||e.shiftKey||e.button)return;e.preventDefault();const h=a.getAttribute('href');if(location.hash!==h)history.pushState(null,'',h);render();if(!h.split('/')[2])$('#main').focus({preventScroll:true})});
+addEventListener('popstate',()=>render());
+$('[data-skip]').onclick=e=>{e.preventDefault();$('#main').focus()};
+
+/* ---------- NAV ---------- */
+const nav=$('#nav'),burger=$('#burger');
+function menu(o){nav.classList.toggle('open',o);burger.setAttribute('aria-expanded',o);burger.setAttribute('aria-label',o?'Close menu':'Open menu');document.body.style.overflow=o?'hidden':'';$('main').inert=o;$('footer').inert=o}
+burger.onclick=()=>menu(!nav.classList.contains('open'));
+addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){menu(false);burger.focus()}});
+matchMedia('(min-width:960px)').addEventListener('change',()=>menu(false));
+function onScroll(){nav.classList.toggle('solid',scrollY>30);if(current!=='services')return;
+let on='';S.forEach(s=>{if($('#svc-'+s.id).getBoundingClientRect().top<220)on=s.id});
+$$('[data-cat]').forEach(a=>{if(a.dataset.cat===on){if(!a.hasAttribute('aria-current')){a.setAttribute('aria-current','true');const c=$('#catnav');c.scrollTo({left:a.offsetLeft-c.clientWidth/2+a.offsetWidth/2})}}else a.removeAttribute('aria-current')})}
+addEventListener('scroll',onScroll,{passive:true});
+
+/* ---------- MOTION ---------- */
+const count=el=>{const end=+el.dataset.count,pre=el.dataset.pre||'',suf=el.dataset.suf||'';if(reduce.matches)return;const t0=performance.now();const tick=t=>{const k=Math.max(0,Math.min((t-t0)/1400,1));el.textContent=pre+Math.round(end*(1-Math.pow(1-k,3)))+suf;if(k<1)requestAnimationFrame(tick)};requestAnimationFrame(tick)};
+if('IntersectionObserver'in window){const io=new IntersectionObserver(es=>es.forEach(x=>{if(!x.isIntersecting)return;x.target.classList.add('in');$$('[data-count]',x.target).forEach(count);io.unobserve(x.target)}),{threshold:0,rootMargin:'0px 0px -40px'});
+/* clipped elements are observed through their parent so the reveal can fire */
+$$('.rv').filter(e=>!e.matches('.art')).forEach(e=>io.observe(e));
+const ia=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){$$(':scope>.art.rv',x.target).forEach(a=>a.classList.add('in'));ia.unobserve(x.target)}}),{rootMargin:'0px 0px -40px'});
+$$('.art.rv').forEach(a=>ia.observe(a.parentElement))}else $$('.rv').forEach(e=>e.classList.add('in'));
+if(matchMedia('(hover:hover) and (pointer:fine)').matches&&!reduce.matches){const cur=$('#cursor'),orb=$('#orb');addEventListener('pointermove',e=>{cur.style.opacity=.8;cur.style.transform=`translate(${e.clientX}px,${e.clientY}px) scale(${e.target.closest('a,button,summary')?1.7:1})`;orb.style.setProperty('--x',(e.clientX/innerWidth-.5)*18+'px');orb.style.setProperty('--y',(e.clientY/innerHeight-.5)*18+'px')},{passive:true})}
+$('#year').textContent=new Date().getFullYear();
+render(!!location.hash);
+})();
+</script>
 </body>
 </html>
